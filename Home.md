@@ -14,11 +14,11 @@ The Item Router is the centre of the system: it has a single buffer slot for ite
 
 The button in the top right of the GUI allows redstone behaviour to be configured, and has a tooltip indicating the mode:
 
-* (Default) Always run - router will run regardless of whether it has a redstone signal
-* Run on high - router will only run if it has a redstone signal (any strength > 0)
-* Run on low - router will only run if it has _no_ redstone signal
-* Never run - router will not run at all
-* Pulsed - router will execute its modules _once_ on a rising redstone edge (i.e. whenever the signal strength increases).  This mode could be used to synchronise the router to a timer, for example.  Note: the router will still not be allowed to run any faster than usual - once per second without Speed Upgrades.
+* (Default) Always - router will run regardless of whether it has a redstone signal
+* High - router will only run if it has a redstone signal (any strength > 0)
+* Low - router will only run if it has _no_ redstone signal
+* Never - router will not run at all
+* Run Once on Pulse - router will run _once_ on a rising redstone edge (i.e. whenever the signal strength increases).  This mode could be used to synchronise the router to a timer, for example.  Note: the router will still not be allowed to run any faster than usual - once per second without Speed Upgrades.
 
 A comparator placed against a router will measure the number of items in the buffer as a proportion of the maximum stack size, following usual vanilla comparator rules.
 
@@ -30,7 +30,7 @@ But to properly use a router, you need...
 
 ## Modules
 
-Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or one second by default, but see Speed Upgrades), it executes each installed module in order, from the leftmost to the rightmost.
+Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see Speed Upgrades), it executes each installed module in order, from the leftmost to the rightmost.
 
 There are 10 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
@@ -123,15 +123,15 @@ While modules define what a router does, Upgrades affect how the router does it.
 
 By default, a router operates on a single item at a time, even if there is more than one item in the buffer.  For example, a Puller module will pull one item from an adjacent inventory, even if there's a whole stack available in that inventory.
 
-By adding Stack Upgrades to a router, this can be increases.  Each Stack Upgrade doubles the number of items that can be processed, up to a maximum of 64, or the item's native stack size (e.g. 16 for Ender Pearls).  It therefore follows that 6 is the maximum number of useful Stack Upgrades which can be installed in one router.
+By adding Stack Upgrades to a router, this can be increased.  Each Stack Upgrade doubles the number of items that can be processed, up to a maximum of 64, or the item's native stack size (e.g. 16 for Ender Pearls).  It therefore follows that 6 is the maximum number of useful Stack Upgrades which can be installed in one router.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) Speed Upgrade
 
 By default, a router ticks every 20 server ticks, or once per second.  On each tick, every installed module is executed in order, left to right.
 
-If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or ten times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
+If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or 10 times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
 
-Note that for performance reasons, Stack Upgrades should always be preferred over Speed Upgrades where possible; use Speed Upgrades sparingly and only where absolutely required for maximum item transfer rate.
+Note that for performance reasons, Stack Upgrades should always be preferred over Speed Upgrades where possible; use Speed Upgrades judiciously and only where absolutely required for maximum item transfer rate.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) Range Upgrade
 
