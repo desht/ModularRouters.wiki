@@ -77,6 +77,7 @@ This more powerful sender module tries to send an item from the router's buffer 
 * Clear line of sight is _not_ required
 * To select the target inventory, Shift-Right-click the target with the Sender Mk2 module in hand.  You will get a confirmation message.
 * If you need to check where a Sender Mk2 is configured to, Left-click with the module in hand, and a particle effect will stream toward the target inventory (the co-ordinates of the target are also shown in the module item's tooltip).
+* The Direction setting is ignored by this module.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender3Module.png) Sender Module Mk3
 
@@ -93,7 +94,7 @@ This can be used to make a very simple early-game sorting system: consider a hor
 This module scans for dropped items in a 13x13x13 cubic area around the router (i.e. up to 6 blocks in each direction), and absorbs them into the router's buffer, if possible.
 
 * The range can be increased up to 25x25x25 (12 blocks in each direction) with Range Upgrades.  Each Range Upgrade increases the distance by 1 block, so up to 6 Range Upgrades can be usefully installed.
-* The scanned area is centred on the router if the module's direction is "None".  If the module has an actual direction configured, the area is offset in that direction by 6 blocks (plus one for each Range Upgrade installed).
+* The scanned area is centred on the router if the module's direction is "None".  If the module has an actual direction configured, the area is offset in that direction by 6 blocks (plus one for each Range Upgrade installed).  E.g. with a direction of UP, the module will only scan an area directly above the router.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/voidModule.png) Void Module
 
