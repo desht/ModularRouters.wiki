@@ -53,7 +53,7 @@ _TODO annotated image of module GUI_
 This module tries to break a block, adjacent to the router in the module's configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
 
 * If there's already something else in the buffer, or the buffer is full, the block will _not_ be broken.
-* If breaking the block yields more than one type of drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer and other items will be left as items on the ground.  In this case, you might also want a Vacuum Module to pull in the extra drops.  If there are multiple drops are of the same type (e.g. redstone ore dropping several redstone dust), all stackable drops will be pulled into the buffer where possible.
+* If breaking the block yields more than one type of drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer and other items will be left as items on the ground.  In this case, you might also want a Vacuum Module to pull in the extra drops.  If there are multiple drops of the same type (e.g. redstone ore dropping several redstone dust), all stackable drops will be pulled into the buffer where possible.
 * The Breaker Module may be crafted with either a Fortune or Silk Touch enchanted book to gain those enchantments' abilities.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) Dropper Module
