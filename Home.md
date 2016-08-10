@@ -22,6 +22,8 @@ Modules actually define what a router does.  An Item Router can have up to nine 
 
 There are XXX different modules, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
+By default, a module operates on a single item at a time, but this can be increased with one or more Stack Upgrades.
+
 _TODO annotated image of module GUI_
 
 1. The filter.  All modules have a 9-slot filter interface where you can add ghost items.  The module will _only_ operate on items which match items in the filter.
@@ -40,7 +42,25 @@ _TODO annotated image of module GUI_
 
 ### Breaker Module
 
-This module tries to break a block in its configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
+This module tries to break a block, adjacent to the router in the module's configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
 
 * If there's already something else in the buffer, or the buffer is full, the block will _not_ be broken.
 * If breaking the block has more than one drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer.  In this case, you might also want a Vacuum Module to pull in the extra drops.
+
+### Dropper Module
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png)
+
+This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
+
+### Placer Module
+
+This module tries to place an item from the router's buffer as a block, adjacent to the router in the module's configured direction.  If the item isn't a block or the destination block is obstructed, nothing will be done.
+
+Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
+
+### Puller Module
+
+This module tries to pull the first eligible item from the inventory in its configured direction, into the router's buffer.  If the buffer is full or contains something else, nothing will be pulled.
+
+###
