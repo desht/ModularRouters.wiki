@@ -40,7 +40,7 @@ _TODO annotated image of module GUI_
 
 7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
 
-### Breaker Module
+### ![](blob/master/src/main/resources/assets/modularrouters/textures/items/brakerModule.png) Breaker Module
 
 This module tries to break a block, adjacent to the router in the module's configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
 
