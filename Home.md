@@ -40,7 +40,7 @@ _TODO annotated image of module GUI_
 
 7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
 
-### ![](blob/master/src/main/resources/assets/modularrouters/textures/items/brakerModule.png) Breaker Module
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/breakerModule.png) Breaker Module
 
 This module tries to break a block, adjacent to the router in the module's configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
 
@@ -51,13 +51,13 @@ This module tries to break a block, adjacent to the router in the module's confi
 
 This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
 
-### Placer Module
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/placerModule.png) Placer Module
 
 This module tries to place an item from the router's buffer as a block, adjacent to the router in the module's configured direction.  If the item isn't a block or the destination block is obstructed, nothing will be done.
 
 Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
 
-### Puller Module
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) Puller Module
 
 This module tries to pull the first eligible item from the inventory in its configured direction, into the router's buffer.  If the buffer is full or contains something else, nothing will be pulled.
 
