@@ -47,9 +47,9 @@ This module tries to break a block, adjacent to the router in the module's confi
 * If there's already something else in the buffer, or the buffer is full, the block will _not_ be broken.
 * If breaking the block has more than one drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer.  In this case, you might also want a Vacuum Module to pull in the extra drops.
 
-### Dropper Module
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) Dropper Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
+This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
 
 ### Placer Module
 
