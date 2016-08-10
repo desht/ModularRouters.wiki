@@ -35,3 +35,12 @@ _TODO annotated image of module GUI_
 5. Use/Ignore Oredict.  This allows for oredict-based matching.  Vanilla example: all music discs have an Oredict equivalence.  If you enable oredict matching and put any music disc in the filter, _all_ music discs will be matched by this module.
 
 6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no more modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.
+
+7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
+
+### Breaker Module
+
+This module tries to break a block in its configured direction.  Most blocks are breakable, although anything with an unbreakable hardness (e.g. vanilla Bedrock or End Portal) can not be broken, nor can any fluid blocks.  If the block is broken, its primary drop(s) will be pulled into the item router's buffer.
+
+* If there's already something else in the buffer, or the buffer is full, the block will _not_ be broken.
+* If breaking the block has more than one drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer.  In this case, you might also want a Vacuum Module to pull in the extra drops.
