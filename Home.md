@@ -82,6 +82,12 @@ This more powerful sender module tries to send an item from the router's buffer 
 
 This top-end sender module operates very much like the Mk2 Sender, but can send to _any_ inventory (in any dimension) with no restrictions!  (Note: target inventory must be chunk-loaded; Modular Routers will not do this for you).
 
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) Sorter Module
+
+This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  (Note this is in addition to any filter you may have defined on the module).
+
+This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The sorter module should have Termination ON (unless your routers all have enough Stack Upgrade to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
+
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/vacuumModule.png) Vacuum Module
 
 This module scans for dropped items in a 13x13x13 cubic area around the router (i.e. up to 6 blocks in each direction), and absorbs them into the router's buffer, if possible.
