@@ -66,9 +66,11 @@ This module tries to drop an item from the router's buffer as an item entity in 
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/placerModule.png) Placer Module
 
-This module tries to place an item from the router's buffer as a block, adjacent to the router in the module's configured direction.  If the item isn't a block or the destination block is obstructed, nothing will be done.
+This module tries to place an item from the router's buffer as a block, adjacent to the router in the module's configured direction.
 
-Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
+* If the item isn't a block or the destination block is obstructed, nothing will be done.
+* Normal Minecraft placement rules are followed; e.g. sugar cane can only be placed next to water on sand/dirt.
+* Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) Puller Module
 
