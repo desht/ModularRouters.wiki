@@ -2,7 +2,7 @@
 
 ## Overview
 
-Welcome to Modular Routers!  This is a low-tech, but (hopefully) situationally very useful mod for moving items around in various ways.  With a single block (the Item Router) and one or more plug-in modules, you can pull items from an inventory, send them to other inventories near & far, place items as blocks, break blocks, drop items into the world, and more.  Think of the Item Router like a super-configurable Hopper on steroids...
+Welcome to Modular Routers!  This is a low-tech, but (hopefully) situationally very useful mod for moving items around in various ways.  With a single block - the Item Router - and one or more plug-in modules, you can pull items from an inventory, send them to other inventories near & far, place items as blocks, break blocks, drop items into the world, and more.  Think of the Item Router like a super-configurable Hopper on steroids...
 
 ## The Item Router
 
@@ -20,7 +20,7 @@ But to properly use a router, you need...
 
 Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or one second by default, but see Speed Upgrades), it executes each installed module in order, from the leftmost to the rightmost.
 
-There are XXX different modules, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
+There are 10 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more Stack Upgrades.
 
@@ -80,11 +80,11 @@ This more powerful sender module tries to send an item from the router's buffer 
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender3Module.png) Sender Module Mk3
 
-This top-end sender module operates very much like the Mk2 Sender, but can send to _any_ inventory (in any dimension) with no restrictions!  (Note: target inventory must be chunk-loaded; Modular Routers will not do this for you).
+This top-end sender module operates very much like the Mk2 Sender, but can send to _any_ inventory (in any dimension) with no restrictions!  Note: the target inventory must be chunk-loaded; Modular Routers will not do this for you.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) Sorter Module
 
-This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  (Note this is in addition to any filter you may have defined on the module).
+This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  Note: this is in addition to any filter you may have defined on the module.
 
 This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The sorter module should have Termination ON (unless your routers all have enough Stack Upgrade to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
 
@@ -98,3 +98,31 @@ This module scans for dropped items in a 13x13x13 cubic area around the router (
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/voidModule.png) Void Module
 
 This dangerous module permanently destroys items in the router's buffer!  It is strongly recommended to configure this module with a Whitelist to prevent accidental deletion of valuable items...
+
+## Upgrades
+
+While modules define what a router does, Upgrades affect how the router does it.  There are three different upgrade types:
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/stackUpgrade.png) Stack Upgrade
+
+By default, a router operates on a single item at a time, even if there is more than one item in the buffer.  For example, a Puller module will pull one item from an adjacent inventory, even if there's a whole stack available in that inventory.
+
+By adding Stack Upgrades to a router, this can be increases.  Each Stack Upgrade doubles the number of items that can be processed, up to a maximum of 64, or the item's native stack size (e.g. 16 for Ender Pearls).  It therefore follows that 6 is the maximum number of useful Stack Upgrades which can be installed in one router.
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) Speed Upgrade
+
+By default, a router ticks every 20 server ticks, or once per second.  On each tick, every installed module is executed in order, left to right.
+
+If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or ten times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
+
+Note that for performance reasons, Stack Upgrades should always be preferred over Speed Upgrades where possible; use Speed Upgrades sparingly and only where absolutely required for maximum item transfer rate.
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) Range Upgrade
+
+This upgrade only affects the following modules:
+
+* Sender Module Mk1
+* Sender Module Mk2
+* Vacuum Module
+
+Each installed Range Upgrade increases the range of those modules by 1 block; see individual module documentation for more details.
