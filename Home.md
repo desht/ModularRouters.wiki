@@ -36,7 +36,7 @@ There are 10 different module types, each of which operates on the router's buff
 
 By default, a module operates on a single item at a time, but this can be increased with one or more Stack Upgrades.
 
-_TODO annotated image of module GUI_
+![](https://github.com/desht/ModularRouters/blob/master/images/module_gui.png)
 
 1. The filter.  All modules have a 9-slot filter interface where you can add ghost items.  The module will _only_ operate on items which match items in the filter.
 
