@@ -14,11 +14,11 @@ The Item Router is the centre of the system: it has a single buffer slot for ite
 
 The button in the top right of the GUI allows redstone behaviour to be configured, and has a tooltip indicating the mode:
 
-* (Default) Always Run - router will run regardless of whether it has a redstone signal
-* High - router will only run if it has a redstone signal (any strength > 0)
-* Low - router will only run if it has _no_ redstone signal
-* Never Run - router will not run at all
-* Run Once on Pulse - router will run _once_ on a rising redstone edge (i.e. whenever the signal strength increases).  This mode could be used to synchronise the router to a timer, for example.  Note: the router will still not be allowed to run any faster than usual - once per second without Speed Upgrades.
+* (Default) **Always Run** - router will run regardless of whether it has a redstone signal
+* **High** - router will only run if it has a redstone signal (any strength > 0)
+* **Low** - router will only run if it has _no_ redstone signal
+* **Never Run** - router will not run at all
+* **Run Once on Pulse** - router will run _once_ on a rising redstone edge (i.e. whenever the signal strength increases).  This mode could be used to synchronise the router to a timer, for example.  Note: the router will still not be allowed to run any faster than usual - once per second without Speed Upgrades.
 
 A comparator placed against a router will measure the number of items in the buffer as a proportion of the maximum stack size, following usual vanilla comparator rules.
 
