@@ -36,7 +36,7 @@ Modules actually define what a router does.  An Item Router can have up to nine 
 
 There are 11 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
-By default, a module operates on a single item at a time, but this can be increased with one or more Stack Upgrades.
+By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade).
 
 ![](https://github.com/desht/ModularRouters/blob/master/images/module_gui.png)
 
