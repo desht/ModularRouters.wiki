@@ -32,7 +32,7 @@ But to properly use a router, you need...
 
 Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see Speed Upgrades), it executes each installed module in order, from the leftmost to the rightmost.
 
-There are 10 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
+There are 11 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more Stack Upgrades.
 
@@ -61,6 +61,10 @@ This module tries to break a block, adjacent to the router in the module's confi
 * If there's already something else in the buffer, or the buffer is full, the block will _not_ be broken.
 * If breaking the block yields more than one type of drop (e.g. mature wheat drops both wheat and seeds), only the first drop will be pulled into the buffer and other items will be left as items on the ground.  In this case, you might also want a Vacuum Module to pull in the extra drops.  If there are multiple drops of the same type (e.g. redstone ore dropping several redstone dust), all stackable drops will be pulled into the buffer where possible.
 * The Breaker Module may be crafted with either a Fortune or Silk Touch enchanted book to gain those enchantments' abilities.
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) Detector Module
+
+This module doesn't actually manipulate items, but instead detects specific items in the router's buffer.  If the buffer contents are matched by the module's filter, it will make the router emit a redstone signal in the configured direction (or all directions if the configured direction is NONE).  The signal level (default: 15) and signal type (default: weak) can be adjust via the module GUI.
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) Dropper Module
 
