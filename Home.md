@@ -32,7 +32,7 @@ But to properly use a router, you need...
 
 ## Modules
 
-Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see Speed Upgrades), it executes each installed module in order, from the leftmost to the rightmost.
+Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes each installed module in order, from the leftmost to the rightmost.
 
 There are 11 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
