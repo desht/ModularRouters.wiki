@@ -1,5 +1,31 @@
 # ModularRouters Wiki
 
+- [ModularRouters Wiki](#modularrouters-wiki)
+  * [Overview](#overview)
+  * [The Item Router](#the-item-router)
+    + [The Buffer](#the-buffer)
+  * [Modules](#modules)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/breakerModule.png) Breaker Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-breakermodulepng--breaker-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) Detector Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-detectormodulepng--detector-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) Dropper Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-droppermodulepng--dropper-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/flingerModule.png) Flinger Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-flingermodulepng--flinger-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modsorterModule.png) Mod Sorter Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-modsortermodulepng--mod-sorter-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/placerModule.png) Placer Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-placermodulepng--placer-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) Puller Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-pullermodulepng--puller-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender1Module.png) Sender Module Mk1](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-sender1modulepng--sender-module-mk1)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender2Module.png) Sender Module Mk2](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-sender2modulepng--sender-module-mk2)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender3Module.png) Sender Module Mk3](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-sender3modulepng--sender-module-mk3)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) Sorter Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-sortermodulepng--sorter-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/vacuumModule.png) Vacuum Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-vacuummodulepng--vacuum-module)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/voidModule.png) Void Module](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-voidmodulepng--void-module)
+  * [Upgrades](#upgrades)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/stackUpgrade.png) Stack Upgrade](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-stackupgradepng--stack-upgrade)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) Speed Upgrade](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-speedupgradepng--speed-upgrade)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) Range Upgrade](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-rangeupgradepng--range-upgrade)
+    + [![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/securityUpgrade.png) Security Upgrade](#----https---githubcom-desht-modularrouters-blob-master-src-main-resources-assets-modularrouters-textures-items-securityupgradepng--security-upgrade)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Overview
 
 Welcome to Modular Routers!  This is a low-tech, but (hopefully) situationally very useful mod for moving items around in various ways.  With a single block - the Item Router - and one or more plug-in modules, you can pull items from an inventory (including modded inventories like Storage Drawers), send them to other inventories near & far, place items as blocks, break blocks, drop items into the world, and more.  Think of the Item Router like a super-configurable Hopper on steroids...
