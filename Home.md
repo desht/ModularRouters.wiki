@@ -169,7 +169,7 @@ This can be used to make a very simple early-game sorting system: consider a hor
 
 ## Upgrades
 
-While modules define what a router does, Upgrades affect how the router does it.  There are three different upgrade types:
+While modules define what a router does, Upgrades affect how the router does it.  There are four different upgrade types:
 
 ### Stack Upgrade
 
