@@ -3,7 +3,6 @@
 ## Table of Contents
 
 - [ModularRouters Wiki](#modularrouters-wiki)
-  * [Table of Contents](#table-of-contents)
   * [Overview](#overview)
   * [The Item Router](#the-item-router)
     + [The Buffer](#the-buffer)
@@ -61,7 +60,7 @@ But to properly use a router, you need...
 
 ## Modules
 
-Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes each installed module in order, from the leftmost to the rightmost.
+Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
 There are 13 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
@@ -79,11 +78,11 @@ By default, a module operates on a single item at a time, but this can be increa
 
 5. Use/Ignore Oredict.  This allows for oredict-based matching.  Vanilla example: all music discs have an Oredict equivalence.  If you enable oredict matching and put any music disc in the filter, _all_ music discs will be matched by this module.
 
-6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no more modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.
+6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no further modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.  Note: termination is not necessary if the router has the maximum number of 6 [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade), since in that case each module will process the entire buffer if it can.
 
 7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
 
-8. Extras. Some modules may have some extra controls for configurable certain module-specific settings. E.g. in this example, the Detector Module has controls for setting the redstone signal level and whether to emit a strong or weak signal.  This section will be blank for modules which don't have any module-specific settings.
+8. Extras. Some modules may have some extra controls for configurable certain module-specific settings. E.g. in the above example, the Detector Module has controls for setting the redstone signal level and whether to emit a strong or weak signal.  This section will be blank for modules which don't have any module-specific settings.
 
 ### Breaker Module
 
@@ -95,7 +94,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ### Detector Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) This module doesn't actually manipulate items, but instead detects specific items in the router's buffer.  If the buffer contents are matched by the module's filter, it will make the router emit a redstone signal in the configured direction (or all directions if the configured direction is NONE).  The signal level (default: 15) and signal type (default: weak) can be adjust via the module GUI.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) This module doesn't actually manipulate items, but instead detects specific items in the router's buffer.  If the buffer contents are matched by the module's filter, it will make the router emit a redstone signal in the configured direction, or all directions if the configured direction is NONE.  The signal level (default: 15) and signal type (default: weak) can be adjust via the module GUI.
 
 ### Dropper Module
 
@@ -154,7 +153,9 @@ See also [Sorter Module](https://github.com/desht/ModularRouters/wiki#-sorter-mo
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  Note: this is in addition to any filter you may have defined on the module.
 
-This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The sorter module should have Termination ON (unless your routers all have enough Stack Upgrade to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
+This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The modules should have Termination ON (unless your routers all have enough Stack Upgrades to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
+
+See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#-modsorter-module)
 
 ### Vacuum Module
 
@@ -201,5 +202,5 @@ Each installed Range Upgrade increases the range of those modules by 1 block up 
 
 * You can add extra players to a Security Upgrade by right-clicking the player with the upgrade in your main hand.
 * You can remove players from a Security Upgrade by shift-right-clicking the player.
-* There is a maximum of 6 additional players per Security Upgrade (so 7 including the creator), but you can install more than one Security Upgrade in a router if necessary.
-* The Security Upgrade does not prevent a router being broken by a player; but since upgrades and modules remain in a broken router, players can't steal modules/upgrades or reconfigure a router (when the router is placed back down, the Security Upgrade remains installed).  If you want to prevent a router being broken, you may wish to explore other mods' block protection capabilities.
+* There is a maximum of 6 additional players per Security Upgrade (so 7 in total, including the creator), but you can install more than one Security Upgrade in a router if necessary.
+* The Security Upgrade does not prevent a router being broken by a player; but since upgrades and modules remain in a broken router, players can't break a router to steal modules/upgrades or reconfigure the router (when the router is placed back down, the Security Upgrade remains installed).  If you want to prevent a router being broken, you may wish to explore other mods' block protection capabilities.
