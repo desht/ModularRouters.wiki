@@ -1,5 +1,7 @@
 # ModularRouters Wiki
 
+## Table of Contents
+
 - [ModularRouters Wiki](#modularrouters-wiki)
   * [Overview](#overview)
   * [The Item Router](#the-item-router)
