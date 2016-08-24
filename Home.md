@@ -2,6 +2,33 @@
 
 ## Table of Contents
 
+- [ModularRouters Wiki](#modularrouters-wiki)
+  * [Table of Contents](#table-of-contents)
+  * [Overview](#overview)
+  * [The Item Router](#the-item-router)
+    + [The Buffer](#the-buffer)
+  * [Modules](#modules)
+    + [Breaker Module](#breaker-module)
+    + [Detector Module](#detector-module)
+    + [Dropper Module](#dropper-module)
+    + [Flinger Module](#flinger-module)
+    + [Mod Sorter Module](#mod-sorter-module)
+    + [Placer Module](#placer-module)
+    + [Puller Module](#puller-module)
+    + [Sender Module Mk1](#sender-module-mk1)
+    + [Sender Module Mk2](#sender-module-mk2)
+    + [Sender Module Mk3](#sender-module-mk3)
+    + [Sorter Module](#sorter-module)
+    + [Vacuum Module](#vacuum-module)
+    + [Void Module](#void-module)
+  * [Upgrades](#upgrades)
+    + [Stack Upgrade](#stack-upgrade)
+    + [Speed Upgrade](#speed-upgrade)
+    + [Range Upgrade](#range-upgrade)
+    + [Security Upgrade](#security-upgrade)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## Overview
 
 Welcome to Modular Routers!  This is a low-tech, but (hopefully) situationally very useful mod for moving items around in various ways.  With a single block - the Item Router - and one or more plug-in modules, you can pull items from an inventory (including modded inventories like Storage Drawers), send them to other inventories near & far, place items as blocks, break blocks, drop items into the world, and more.  Think of the Item Router like a super-configurable Hopper on steroids...
