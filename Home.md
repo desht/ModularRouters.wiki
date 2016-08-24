@@ -34,7 +34,7 @@ But to properly use a router, you need...
 
 Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes each installed module in order, from the leftmost to the rightmost.
 
-There are 11 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
+There are 13 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade).
 
@@ -71,6 +71,21 @@ This module doesn't actually manipulate items, but instead detects specific item
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) Dropper Module
 
 This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/flingerModule.png) Flinger Module
+
+This module behaves like the dropper module, except that it also imparts a configurable velocity to the dropped item, potentially throwing the item a considerable distance.  You can adjust the item's speed, pitch and yaw via the module's GUI.
+
+* Pitch and Yaw are in degrees, relative to a *base* pitch or yaw.
+* If the module ejects Up or Down, the base pitch is +90° or -90°, respectively.  Otherwise, the base pitch is 0°.
+* If the module ejects Up or Down, the base yaw is the router's facing direction.  Otherwise the base yaw is taken from the module's direction.
+* Example: a speed of 1.0, pitch/yaw of 0°, and a horizontal module direction, will throw an item along the ground for a distance of about 7 blocks.
+
+### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modsorterModule.png) Mod Sorter Module
+
+This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is an item in the inventory from the same mod as the buffer item.  Note: this is in addition to any filter you may have defined on the module.
+
+See also [Sorter Module](https://github.com/desht/ModularRouters/wiki#-sorter-module)
 
 ### ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/placerModule.png) Placer Module
 
