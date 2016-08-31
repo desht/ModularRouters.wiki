@@ -134,7 +134,7 @@ See also [Sorter Module](https://github.com/desht/ModularRouters/wiki#-sorter-mo
 
 A good use-case for this module would be to extract ores/cobblestone/dirt etc. from the player's inventory, and send it on to the player's main storage system in their base.
 
-Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#-security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
+Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
 
 ### Puller Module
 
