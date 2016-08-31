@@ -13,6 +13,7 @@
     + [Flinger Module](#flinger-module)
     + [Mod Sorter Module](#mod-sorter-module)
     + [Placer Module](#placer-module)
+    + [Player Module](#player-module)
     + [Puller Module](#puller-module)
     + [Sender Module Mk1](#sender-module-mk1)
     + [Sender Module Mk2](#sender-module-mk2)
@@ -62,7 +63,7 @@ But to properly use a router, you need...
 
 Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
-There are 13 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
+There are 14 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade).
 
@@ -122,6 +123,18 @@ See also [Sorter Module](https://github.com/desht/ModularRouters/wiki#-sorter-mo
 * If the item isn't a block or the destination block is obstructed, nothing will be done.
 * Normal Minecraft placement rules are followed; e.g. sugar cane can only be placed next to water on sand/dirt.
 * Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
+
+### Player Module
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/playerModule.png) This module tries to transfer items between the router and a player's own inventory.  The player can be anywhere in any dimension, making this a rather powerful module.
+
+* The module can transfer items either from or to the player; you can set this in the module's GUI.
+* The module can operate on either the player's main 36-slot inventory, their 4-slot armor inventory, or their offhand slot.  This can also be set in the module's GUI.
+* Extracted/inserted items can of course be filtered by the module.
+
+A good use-case for this module would be to extract ores/cobblestone/dirt etc. from the player's inventory, and send it on to the player's main storage system in their base.
+
+Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#-security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
 
 ### Puller Module
 
