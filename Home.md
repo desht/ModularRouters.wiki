@@ -183,7 +183,7 @@ See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#-modso
 
 ## Upgrades
 
-While modules define what a router does, Upgrades affect how the router does it.  There are four different upgrade types:
+While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are four different upgrade types:
 
 ### Stack Upgrade
 
