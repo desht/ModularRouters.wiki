@@ -61,11 +61,11 @@ But to properly use a router, you need...
 
 ## Modules
 
-Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#-speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
+Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
 There are 14 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
-By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade).
+By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#stack-upgrade).
 
 ![](https://github.com/desht/ModularRouters/blob/master/images/module_gui.png)
 
@@ -79,7 +79,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 5. Use/Ignore Oredict.  This allows for oredict-based matching.  Vanilla example: all music discs have an Oredict equivalence.  If you enable oredict matching and put any music disc in the filter, _all_ music discs will be matched by this module.
 
-6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no further modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.  Note: termination is not necessary if the router has the maximum number of 6 [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#-stack-upgrade), since in that case each module will process the entire buffer if it can.
+6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no further modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.  Note: termination is not necessary if the router has the maximum number of 6 [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#stack-upgrade), since in that case each module will process the entire buffer if it can.
 
 7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
 
