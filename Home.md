@@ -140,7 +140,7 @@ Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#security
 
 ### Puller Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) This module tries to pull the first eligible item from the inventory in its configured direction, into the router's buffer.  If the buffer is full or contains something else, nothing will be pulled.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) This module tries to pull the first eligible item from the inventory in its configured direction into the router's buffer.  If the buffer is full or contains something that stacks with nothing in the inventory, nothing will be pulled.
 
 ### Sender Module Mk1
 
