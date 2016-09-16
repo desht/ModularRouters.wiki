@@ -88,7 +88,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 1. The filter.  All modules have a 9-slot filter interface where you can add ghost items.  The module will _only_ operate on items which match items in the filter.
 
-2. Whitelist/Blacklist toggle.  Default is an empty Blacklist which means "allow everything".  An empty Whitelist means "deny everything".  
+2. Whitelist/Blacklist toggle.  A blacklist with no items in the filter will match everything; a whitelist with no items will match nothing. 
 
 3. Match/Ignore Metadata.  This allows matching or ignoring of items' damage values; either the damage on a item with durability, or the metadata on items such as wool.  Example: if you select Ignore Metadata and put wool in the filter, the module will work on wool of _any_ colour.
 
@@ -96,9 +96,9 @@ By default, a module operates on a single item at a time, but this can be increa
 
 5. Use/Ignore Oredict.  This allows for oredict-based matching.  Vanilla example: all music discs have an Oredict equivalence.  If you enable oredict matching and put any music disc in the filter, _all_ music discs will be matched by this module.
 
-6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no further modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.  Note: termination is not necessary if the router has the maximum number of 6 [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#stack-upgrade), since in that case each module will process the entire buffer if it can.
+6. Termination.  If Termination is **ON**, and this module succeeds in processing an item, no further modules will be executed on this router tick.  Example: say the first module in the router is set to match Stone, and the second module is set to match anything - if there's a stack of Stone in the router, and you want it all to be processed by the first module (e.g. send it all in a certain direction), you would enable Termination on the first module, so as soon as the router finds a match, it stops there.
 
-7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is "None", and in most cases a module with a direction of None will not do anything, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).
+7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is **None**, and in most (but not all) cases a module with a direction of None will do nothing, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).  This section will be blank for modules which don't need a direction, e.g. Sender Mk2/Mk3, Player, Void...
 
 8. Extras. Some modules may have some extra controls for configurable certain module-specific settings. E.g. in the above example, the Detector Module has controls for setting the redstone signal level and whether to emit a strong or weak signal.  This section will be blank for modules which don't have any module-specific settings.
 
@@ -112,7 +112,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ### Detector Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) This module doesn't actually manipulate items, but instead detects specific items in the router's buffer.  If the buffer contents are matched by the module's filter, it will make the router emit a redstone signal in the configured direction, or all directions if the configured direction is NONE.  The signal level (default: 15) and signal type (default: weak) can be adjust via the module GUI.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/detectorModule.png) This module doesn't actually manipulate items, but instead detects specific items in the router's buffer.  If the buffer contents are matched by the module's filter, it will make the router emit a redstone signal in the configured direction, or all directions if the configured direction is **None**.  The signal level (default: 15) and signal type (default: weak) can be adjust via the module GUI.
 
 ### Dropper Module
 
@@ -196,7 +196,7 @@ See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#modsor
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/vacuumModule.png) This module scans for dropped items in a 13x13x13 cubic area around the router (i.e. up to 6 blocks in each direction), and absorbs them into the router's buffer, if possible.
 
 * The range can be increased up to 25x25x25 (12 blocks in each direction) with [Range Upgrades](https://github.com/desht/ModularRouters/wiki#range-upgrade).  Each Range Upgrade increases the distance by 1 block, so up to 6 Range Upgrades can be usefully installed.
-* The scanned area is centred on the router if the module's direction is "None".  If the module has an actual direction configured, the area is offset in that direction by 6 blocks (plus one for each Range Upgrade installed).  E.g. with a direction of UP, the module will only scan an area directly above the router.
+* The scanned area is centered on the router if the module's direction is **None**.  If the module has an actual direction configured, the area is offset in that direction by 6 blocks (plus one for each Range Upgrade installed).  E.g. with a direction of UP, the module will only scan an area directly above the router.
 
 ### Void Module
 
