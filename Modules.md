@@ -61,6 +61,8 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 ### Mod Sorter Module
 
+_This module has been deprecated as of v1.1.0, and replaced by the [Mod Filter](Filters#mod-filter).  Existing modules will continue to function, but can no longer be crafted._
+
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modsorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is an item in the inventory from the same mod as the buffer item.  Note: this is in addition to any filter you may have defined on the module.
 
 See also [Sorter Module](Modules#sorter-module)
@@ -114,6 +116,8 @@ Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this m
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender3Module.png) This top-end sender module operates very much like the Mk2 Sender, but can send to _any_ inventory (in any dimension) with no restrictions!  Note: the target inventory must be chunk-loaded; Modular Routers will not do this for you.
 
 ### Sorter Module
+
+_This module has been deprecated as of v1.1.0, and replaced by the [Bulk Item Filter](Filters#bulk-item-filter).  Existing modules will continue to function, but can no longer be crafted._
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  Note: this is in _addition_ to any filter you may have defined on the module.
 
