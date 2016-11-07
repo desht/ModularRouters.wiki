@@ -24,9 +24,9 @@
     + [Sorter Module](#sorter-module)
     + [Vacuum Module](#vacuum-module)
     + [Void Module](#void-module)
-  * [Module Enhancements](#module-enhancements)
-    + [Redstone Enhancement](#redstone-enhancement)
-    + [Regulator Enhancement](#regulator-enhancement)
+  * [Module Enhancements](https://github.com/desht/ModularRouters/wiki/Module-Enhancements)
+    + [Redstone Enhancement](https://github.com/desht/ModularRouters/wiki/Module-Enhancements#redstone-enhancement)
+    + [Regulator Enhancement](https://github.com/desht/ModularRouters/wiki/Module-Enhancements#regulator-enhancement)
   * [Upgrades](#upgrades)
     + [Camouflage Upgrade](#camouflage-upgrade)
     + [Range Upgrade](#range-upgrade)
@@ -216,29 +216,6 @@ See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#modsor
 ### Void Module
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/voidModule.png) This dangerous module permanently destroys items in the router's buffer!  It is strongly recommended to configure this module with a Whitelist to prevent accidental deletion of valuable items...
-
-## Module Enhancements
-
-Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's recommended to have a recipe display mod such as JEI installed to see what can be crafted.
-
-### Redstone Enhancement
-
-Normally, a module is run when the router runs, no questions asked.  However, adding the Redstone Enhancement to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
-
-When a module has the Redstone Enhancement activated, you will see an extra button in its GUI for setting its redstone behaviour, the same as the button in the Item Router's GUI.
-
-Example: get 2 Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, and on a high signal, and the other module to drop to the left, and on a high signal.  With these two modules in a router, the router will drop to the right if it has a redstone signal, and to the left if it doesn't.  Redstone-based item routing.
-
-### Regulator Enhancement
-
-The Regulator Enhancement allows for more precise control over how many items may be sent to or pulled from an inventory, or the router's buffer.
-
-When a module has the Regulator Enhancement activated, you will see an extra numeric textfield in its GUI where you can configure a limit.  This limit is interpreted differently depending on the particular module:
-
-* For the Sender Mk1/2/3 Modules and Player Module in insert mode, the modules will only send an item to the inventory if there are fewer than the configured number of that item already in the inventory.
-* For the Puller and Player Module in extract mode, the modules will only pull an item from the inventory if there are more than the configured number of that item in the inventory.
-* For the Dropper, Flinger, Placer & Void Modules, the modules will only run if there are more than the configured number of that item in the router's buffer.
-* For the Breaker & Vacuum Modules, the modules will only run if there are fewer than the configured number of that item in the router's buffer.
 
 ## Upgrades
 
