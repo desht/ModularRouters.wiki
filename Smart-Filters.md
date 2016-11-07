@@ -24,7 +24,7 @@ There are currently three types of smart filter (more may be added in future):
 
 ### Regex Filter
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/refexFilter.png) This filter allows for matching of items with a regular expression against the item's displayed name.  Regular expressions are very powerful, but take some learning to unlock their full potential.  However, basic regex usage isn't too difficult.  There are many websites with tutorial information on regular expressions, e.g. https://regexone.com/, http://www.rexegg.com/ ...
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/regexFilter.png) This filter allows for matching of items with a regular expression against the item's displayed name.  Regular expressions are very powerful, but take some learning to unlock their full potential.  However, basic regex usage isn't too difficult.  There are many websites with tutorial information on regular expressions, e.g. https://regexone.com/, http://www.rexegg.com/ ...
 
 * Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
 * Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.  You can have up to 6 regular expressions in one filter.
