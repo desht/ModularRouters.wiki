@@ -24,10 +24,10 @@ This filter allows for matching of items by their mod.  Up to 6 mods can be adde
 
 ### Regex Filter
 
-This filter allows for matching of items with a regular expression against the item's displayed name.  Regular expressions are very powerful, but need a little learning to take full advantage of.  Still, there are some simple forms which take no particular knowledge.
+This filter allows for matching of items with a regular expression against the item's displayed name.  Regular expressions are very powerful, but take some learning to unlock their full potential.  However, basic regex usage isn't too difficult.  There are many websites with tutorial information on regular expressions, e.g. https://regexone.com/, http://www.rexegg.com/ ...
 
 * Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
-* Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.
+* Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.  You can have up to 6 regular expressions in one filter.
 * Click the red 'X' next to any regex to remove it from the list.
-* Matches are case-insenstive.
-* Example: adding a regex of 'red' will matching any items with 'red' in their name (redstone, red stained glass, rose red).  Unfortunately, it will also match 'powered lamp'.
+* Matches are case-insensitive.
+* Example: adding a regex of 'red' will matching any items with 'red' in their name (redstone, red stained glass, rose red).  Unfortunately, it will also match 'powered lamp', but you can avoid this by using a regex of '\bred' - the '\b' sequence means "match only at a word boundary".
