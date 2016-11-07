@@ -1,0 +1,33 @@
+## Filters
+
+Filters are craftable items which can be inserted into a module's filter slots like any other item, but which have various sophisticated item matching functionality.
+
+Note that when a filter is added to a module, only a copy of that filter is added.  That copy can then be configured while installed (by middle-clicking it in the module's GUI, or pressing 'C' while the mouse is over it) and the original - real - filter item will not be affected.  This means that one filter can be installed in any number of modules and independently configured; in theory you only need one of each filter item, but in practice it may be more convenient to have several.
+
+There are currently three available filter modules:
+
+### Bulk Item Filter
+
+This filter allows for high-performance matching of up to 54 different items.  The only restriction is that the Bulk Item Filter does not do NBT or Ore Dictionary matching (although this may be changed in a later version of Modular Routers).
+
+* Sneak+Right-click this filter against any inventory-holding block to merge a copy of that's blocks contents into the filter.
+* Right-click the filter to open a GUI showing the items currently in the filter.  You can Sneak+Right-click any item to delete it from the filter, or press the red 'X' button to clear the filter.
+* When the filter is in a module that is in a router, you can open its GUI by middle-clicking it (or pressing 'C' over it).  When the module has a valid inventory targeted, two extra buttons on the GUI are available: a green '+' button to Merge the target inventory, and a blue '=' button to Load the target inventory.
+
+### Mod Filter
+
+This filter allows for matching of items by their mod.  Up to 6 mods can be added per installed filter.
+
+* Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
+* Drop any item into the item slot in the top-left corner of the GUI.  The item's mod name will be displayed to the right.  Click the '+' button to add to the mod list below.
+* Click the red 'X' button to remove any mod from the list.
+
+### Regex Filter
+
+This filter allows for matching of items with a regular expression against the item's displayed name.  Regular expressions are very powerful, but need a little learning to take full advantage of.  Still, there are some simple forms which take no particular knowledge.
+
+* Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
+* Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.
+* Click the red 'X' next to any regex to remove it from the list.
+
+* Example: 
