@@ -8,7 +8,7 @@ The Item Router is the centre of the system: it has a single buffer slot for ite
 
 The Item Router has a single-slot buffer for items.  Why only a single slot?  The router is intended to move items around, not store them.  However, if you want to use it as a 1-slot chest, you can; its inventory is fully accessible by vanilla hoppers and any other mods piping systems.
 
-But to properly use a router, you need [Modules](https://github.com/desht/ModularRouters/wiki#modules).
+But to properly use a router, you need [Modules](Modules).
 
 ### Redstone Mode
 
@@ -26,13 +26,13 @@ A comparator placed against a router will measure the number of items in the buf
 
 ### Eco Mode
 
-Next to the redstone mode button is a button with a little green leaf icon, crossed out by default.  This button lets you put the router into **Eco Mode**.  This is a CPU-saving mechanism, whereby a router in Eco Mode will slow itself down if it hasn't processed an item in a certain length of time - by default 15 seconds, but you can change that in the mod config.  Instead of running every second (or faster with Speed Upgrades), a slowed-down router will only run every 5 seconds (by default - again, configurable).  Once an item gets processed, the router will return to running at full speed.
+To the left the redstone mode button is a button with a little green leaf icon, crossed out by default.  This button lets you put the router into **Eco Mode**.  This is a CPU-saving mechanism, whereby a router in Eco Mode will slow itself down if it hasn't processed an item in a certain length of time - by default 15 seconds, but you can change that in the mod config.  Instead of running every second (or faster with Speed Upgrades), a slowed-down router will only run every 5 seconds (by default - again, configurable).  Once an item gets processed, the router will return to running at full speed.
 
 When should you use Eco Mode?  You will see benefits when:
 
 * The router processes items infrequently.
 * The router has modules which need to do a lot of work (in particular scanning large inventories).  Good examples here are a Puller Module pulling from a big chest like an Actually Additions crate, or a Sorter Module sorting into a big inventory.
-* You don't need super-fast response times.  E.g. a Player Module extracting ores from a player's inventory is probably fine if it only checks every 5 seconds instead of every second.
+* You don't need super-fast response times.  E.g. a [Player Module](Modules#player-module) extracting ores from a player's inventory is probably fine if it only checks every 5 seconds instead of every second.
 * You're playing multiplayer.  It doesn't hurt to use Eco Mode in singleplayer, but it's less important. 
 
 You don't _need_ to use Eco Mode at all, but applied judiciously, it can help reduce CPU load on busy servers, making for a better experience for everyone.
