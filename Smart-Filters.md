@@ -2,7 +2,7 @@
 
 Filters are craftable items which can be inserted into a module's filter slots like any other item, but which have various sophisticated item matching functionality.  Filters were added in v1.1.0 of Modular Routers.
 
-Note that when a smart filter is added to a module, only a copy of that filter is added.  That copy can then be configured while installed (by middle-clicking it in the module's GUI, or pressing 'C' while the mouse is over it) and the original - real - filter item will not be affected.  This means that one filter can be installed in any number of modules and independently configured; in theory you only need one of each filter item, but in practice it may be more convenient to have several.
+Note that when a smart filter is added to a module, only a copy of that filter is added.  That copy can be configured while installed (by middle-clicking it in the module's GUI, or pressing 'C' while the mouse is over it) and the original - real - filter item will not be affected.  This means that in theory you only need one of each type of filter item (you can install the same item in multiple modules), but in practice it may be more convenient to have several of each.
 
 There are currently three types of smart filter (more may be added in future):
 
@@ -31,3 +31,4 @@ There are currently three types of smart filter (more may be added in future):
 * Click the red 'X' next to any regex to remove it from the list.
 * Matches are case-insensitive.
 * Example: adding a regex of 'red' will matching any items with 'red' in their name (redstone, red stained glass, rose red).  Unfortunately, it will also match 'powered lamp', but you can avoid this by using a regex of '\bred' - the '\b' sequence means "match only at a word boundary".
+* Example: configure a player module to extract from the player's main inventory, and put a regex filter of '\bore' in the module.  This can be used to extract any ores from your inventory, regardless of where you are, into your ore processing system.
