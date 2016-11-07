@@ -223,7 +223,7 @@ Module Enhancements are a way of adding extra functionality to an individual mod
 
 ### Redstone Enhancement
 
-Normally, a module is simply when the router runs, no questions asked.  However, adding the Redstone Enhancement to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
+Normally, a module is run when the router runs, no questions asked.  However, adding the Redstone Enhancement to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
 
 When a module has the Redstone Enhancement activated, you will see an extra button in its GUI for setting its redstone behaviour, the same as the button in the Item Router's GUI.
 
