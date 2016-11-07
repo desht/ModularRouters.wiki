@@ -1,10 +1,10 @@
 ## Modules
 
-Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
+Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](Upgrades#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
 There are 15 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
-By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#stack-upgrade).
+By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](Upgrades#stack-upgrade).
 
 ![](https://github.com/desht/ModularRouters/blob/master/images/module_gui.png)
 
@@ -46,8 +46,8 @@ By default, a module operates on a single item at a time, but this can be increa
 
 Using this module, it's possible to build large extending bridges and doorways.  (If you've used the Tinker's Drawbridge from the Tinker's Mechworks mod in 1.7.10, the functionality will be familiar).
 
-* See also the [Camouflage Upgrade](https://github.com/desht/ModularRouters/wiki#camouflage-upgrade), which may be useful to hide the router.
-* The default range (i.e. number of blocks which can be placed) is 12, but this can be increased up to 24 with [Range Upgrades](https://github.com/desht/ModularRouters/wiki#range-upgrade).
+* See also the [Camouflage Upgrade](Upgrades#camouflage-upgrade), which may be useful to hide the router.
+* The default range (i.e. number of blocks which can be placed) is 12, but this can be increased up to 24 with [Range Upgrades](Upgrades#range-upgrade).
 * If you change the module's direction while it has blocks extended, you may get the router a little confused.  In this case, breaking and replacing the router will help.
 
 ### Flinger Module
@@ -63,7 +63,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modsorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is an item in the inventory from the same mod as the buffer item.  Note: this is in addition to any filter you may have defined on the module.
 
-See also [Sorter Module](https://github.com/desht/ModularRouters/wiki#sorter-module)
+See also [Sorter Module](Modules#sorter-module)
 
 ### Placer Module
 
@@ -85,7 +85,7 @@ A good use-case for this module would be to extract ores/cobblestone/dirt etc. f
 
 The Player Module is keyed to a specific player; the item tooltip shows the owner.  This is set to the player who initially crafted the module, but can be overridden by holding the module and sneak-right-clicking it.  You might also need to do this if you obtained the module by other means (creative, JEI cheat mode...).
 
-Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
+Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
 
 ### Puller Module
 
@@ -95,7 +95,7 @@ Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#security
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender1Module.png) This module tries to send an item from the router's buffer to an inventory in the module's configured direction:
 
-* The target inventory can be up to 8 blocks away (up to 16 with [Range Upgrades](https://github.com/desht/ModularRouters/wiki#range-upgrade) )
+* The target inventory can be up to 8 blocks away (up to 16 with [Range Upgrades](Upgrades#range-upgrade) )
 * The target inventory must be directly along the X, Y, or Z axis
 * The router must have clear line of sight to the target inventory; no opaque blocks, but blocks such as glass, fences, iron bars etc. are OK
 
@@ -103,7 +103,7 @@ Using a [Security Upgrade](https://github.com/desht/ModularRouters/wiki#security
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender2Module.png) This more powerful sender module tries to send an item from the router's buffer to a nearby inventory:
 
-* The target inventory can be up to 16 blocks away (up to 32 with [Range Upgrades](https://github.com/desht/ModularRouters/wiki#range-upgrade) )
+* The target inventory can be up to 16 blocks away (up to 32 with [Range Upgrades](Upgrades#range-upgrade) )
 * Clear line of sight is _not_ required
 * To select the target inventory, Shift-Right-click the target with the Sender Mk2 module in hand.  You will get a confirmation message.
 * If you need to check where a Sender Mk2 is configured to, Left-click with the module in hand, and a particle effect will stream toward the target inventory (the co-ordinates of the target are also shown in the module item's tooltip).
@@ -121,13 +121,13 @@ A "match" is considered to occur when the items match, and the metadata matches 
 
 This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The modules should have Termination ON (unless your routers all have enough Stack Upgrades to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
 
-See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#modsorter-module)
+See also [Mod Sorter Module](Modules#modsorter-module)
 
 ### Vacuum Module
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/vacuumModule.png) This module scans for dropped items in a 13x13x13 cubic area around the router (i.e. up to 6 blocks in each direction), and absorbs them into the router's buffer, if possible.
 
-* The range can be increased up to 25x25x25 (12 blocks in each direction) with [Range Upgrades](https://github.com/desht/ModularRouters/wiki#range-upgrade).  Each Range Upgrade increases the distance by 1 block, so up to 6 Range Upgrades can be usefully installed.
+* The range can be increased up to 25x25x25 (12 blocks in each direction) with [Range Upgrades](Upgrades#range-upgrade).  Each Range Upgrade increases the distance by 1 block, so up to 6 Range Upgrades can be usefully installed.
 * The scanned area is centered on the router if the module's direction is **None**.  If the module has an actual direction configured, the area is offset in that direction by 6 blocks (plus one for each Range Upgrade installed).  E.g. with a direction of UP, the module will only scan an area directly above the router.
 
 ### Void Module
