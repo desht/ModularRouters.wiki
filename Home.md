@@ -27,12 +27,12 @@
   * [Module Enhancements](Module-Enhancements)
     + [Redstone Enhancement](Module-Enhancements#redstone-enhancement)
     + [Regulator Enhancement](Module-Enhancements#regulator-enhancement)
-  * [Upgrades](#upgrades)
-    + [Camouflage Upgrade](#camouflage-upgrade)
-    + [Range Upgrade](#range-upgrade)
-    + [Stack Upgrade](#stack-upgrade)
-    + [Speed Upgrade](#speed-upgrade)
-    + [Security Upgrade](#security-upgrade)
+  * [Upgrades](Upgrades)
+    + [Camouflage Upgrade](Upgrades#camouflage-upgrade)
+    + [Range Upgrade](Upgrades#range-upgrade)
+    + [Security Upgrade](Upgrades#security-upgrade)
+    + [Speed Upgrade](Upgrades#speed-upgrade)
+    + [Stack Upgrade](Upgrades#stack-upgrade)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -81,48 +81,3 @@ When should you use Eco Mode?  You will see benefits when:
 
 You don't _need_ to use Eco Mode at all, but applied judiciously, it can help reduce CPU load on busy servers, making for a better experience for everyone.
 
-
-## Upgrades
-
-While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are four different upgrade types:
-
-### Camouflage Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the router against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
-
-* Not all blocks can be used.  In general, any block with a simple model (doesn't have to be a full cube) will work, but some more complex block models will either refuse to copy or render as a empty cube.
-
-### Range Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) This upgrade only affects the following modules:
-
-* Extruder Module
-* Sender Module Mk1
-* Sender Module Mk2
-* Vacuum Module
-
-Each installed Range Upgrade increases the range of those modules by 1 block up to a module-specific hard maximum; see individual module documentation for more details.
-
-### Stack Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/stackUpgrade.png) By default, a router operates on a single item at a time, even if there is more than one item in the buffer.  For example, a Puller module will pull one item from an adjacent inventory, even if there's a whole stack available in that inventory.
-
-By adding Stack Upgrades to a router, this can be increased.  Each Stack Upgrade doubles the number of items that can be processed, up to a maximum of 64, or the item's native stack size (e.g. 16 for Ender Pearls).  It therefore follows that 6 is the maximum number of useful Stack Upgrades which can be installed in one router.
-
-### Speed Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) By default, a router ticks every 20 server ticks, or once per second.  On each tick, every installed module is executed in order, left to right.
-
-If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or 10 times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
-
-Note that for performance reasons, Stack Upgrades should always be preferred over Speed Upgrades where possible; use Speed Upgrades judiciously and only where absolutely required for maximum item transfer rate.  Be Kind To Your Server (tm).
-
-### Security Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/securityUpgrade.png) This module, when inserted, will restrict the players who can open the router's GUI.  By default, it only permits the player who crafted the upgrade.
-
-* You can add extra players to a Security Upgrade by right-clicking the player with the upgrade in your main hand.
-* You can remove players from a Security Upgrade by shift-right-clicking the player.
-* There is a maximum of 6 additional players per Security Upgrade (so 7 in total, including the creator), but you can install more than one Security Upgrade in a router if necessary.
-* The Security Upgrade does not prevent a router being broken by a player; but since upgrades and modules remain in a broken router, players can't break a router to steal modules/upgrades or reconfigure the router (when the router is placed back down, the Security Upgrade remains installed).  If you want to prevent a router being broken, you may wish to explore other mods' block protection capabilities.
-* There is a non-craftable item called the **Security Override Card** - this can be obtained in creative mode or cheating the item in via JEI etc.  A player who holds one of these in either hand is not affected by any Security Upgrade, and can access any router.
