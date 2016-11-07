@@ -16,7 +16,7 @@ The Regulator Enhancement allows for more precise control over how many items ma
 
 When a module has the Regulator Enhancement activated, you will see an extra numeric textfield in its GUI where you can configure a limit.  The module's tooltip text will also show the limit.  This limit is interpreted differently depending on the particular module:
 
-* For the Sender Mk1/2/3 Modules and Player Module in insert mode, the modules will only send an item to the inventory if there are fewer than the configured number of that item already in the inventory.
-* For the Puller and Player Module in extract mode, the modules will only pull an item from the inventory if there are more than the configured number of that item in the inventory.
+* For the Sender Mk1/2/3 Modules and Player Module (in insert mode), the modules will only send an item to the inventory if there are fewer than the configured number of that item already in the inventory.
+* For the Puller and Player Module (in extract mode), the modules will only pull an item from the inventory if there are more than the configured number of that item in the inventory.
 * For the Dropper, Flinger, Placer & Void Modules, the modules will only run if there are more than the configured number of that item in the router's buffer.
 * For the Breaker & Vacuum Modules, the modules will only run if there are fewer than the configured number of that item in the router's buffer.
