@@ -29,5 +29,5 @@ This filter allows for matching of items with a regular expression against the i
 * Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
 * Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.
 * Click the red 'X' next to any regex to remove it from the list.
-
-* Example: 
+* Matches are case-insenstive.
+* Example: adding a regex of 'red' will matching any items with 'red' in their name (redstone, red stained glass, rose red).  Unfortunately, it will also match 'powered lamp'.
