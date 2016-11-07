@@ -21,6 +21,7 @@ There are currently three types of smart filter (more may be added in future):
 * Right-click the filter to open its GUI (or middle-click a filter which is installed in a module).
 * Drop any item into the item slot in the top-left corner of the GUI.  The item's mod name will be displayed to the right.  Click the '+' button to add to the mod list below.
 * Click the red 'X' button to remove any mod from the list.
+* Vanilla items can be added too, and their "mod" will be shown as "Minecraft".
 
 ### Regex Filter
 
