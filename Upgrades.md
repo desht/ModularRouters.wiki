@@ -5,7 +5,7 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 
 ### Camouflage Upgrade
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the router against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the module against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
 
 * Not all blocks can be used.  In general, any block with a simple model (doesn't have to be a full cube) will work, but some more complex block models will either refuse to copy or render as a empty cube.
 
