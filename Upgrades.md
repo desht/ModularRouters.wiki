@@ -1,7 +1,7 @@
 
 ## Upgrades
 
-While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are four different upgrade types:
+While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are five different upgrade types:
 
 ### Camouflage Upgrade
 
