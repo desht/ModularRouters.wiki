@@ -25,9 +25,10 @@
     + [Vacuum Module](#vacuum-module)
     + [Void Module](#void-module)
   * [Upgrades](#upgrades)
+    + [Camouflage Upgrade](#camouflage-upgrade)
+    + [Range Upgrade](#range-upgrade)
     + [Stack Upgrade](#stack-upgrade)
     + [Speed Upgrade](#speed-upgrade)
-    + [Range Upgrade](#range-upgrade)
     + [Security Upgrade](#security-upgrade)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -217,6 +218,22 @@ See also [Mod Sorter Module](https://github.com/desht/ModularRouters/wiki#modsor
 
 While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are four different upgrade types:
 
+### Camouflage Upgrade
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the router against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
+
+* Not all blocks can be used.  In general, any block with a simple model (doesn't have to be a full cube) will work, but some more complex block models will either refuse to copy or render as a empty cube.
+
+### Range Upgrade
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) This upgrade only affects the following modules:
+
+* Sender Module Mk1
+* Sender Module Mk2
+* Vacuum Module
+
+Each installed Range Upgrade increases the range of those modules by 1 block up to a module-specific hard maximum; see individual module documentation for more details.
+
 ### Stack Upgrade
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/stackUpgrade.png) By default, a router operates on a single item at a time, even if there is more than one item in the buffer.  For example, a Puller module will pull one item from an adjacent inventory, even if there's a whole stack available in that inventory.
@@ -230,16 +247,6 @@ By adding Stack Upgrades to a router, this can be increased.  Each Stack Upgrade
 If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or 10 times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
 
 Note that for performance reasons, Stack Upgrades should always be preferred over Speed Upgrades where possible; use Speed Upgrades judiciously and only where absolutely required for maximum item transfer rate.  Be Kind To Your Server (tm).
-
-### Range Upgrade
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) This upgrade only affects the following modules:
-
-* Sender Module Mk1
-* Sender Module Mk2
-* Vacuum Module
-
-Each installed Range Upgrade increases the range of those modules by 1 block up to a module-specific hard maximum; see individual module documentation for more details.
 
 ### Security Upgrade
 
