@@ -12,6 +12,7 @@
     + [Breaker Module](#breaker-module)
     + [Detector Module](#detector-module)
     + [Dropper Module](#dropper-module)
+    + [Extruder Module](#extruder-module)
     + [Flinger Module](#flinger-module)
     + [Mod Sorter Module](#mod-sorter-module)
     + [Placer Module](#placer-module)
@@ -80,7 +81,7 @@ You don't _need_ to use Eco Mode at all, but applied judiciously, it can help re
 
 Modules actually define what a router does.  An Item Router can have up to nine modules installed, and every router tick (which is 20 server ticks or 1 second by default, but see [Speed Upgrades](https://github.com/desht/ModularRouters/wiki#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
-There are 14 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
+There are 15 different module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) while the mouse is over an installed module in the router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](https://github.com/desht/ModularRouters/wiki#stack-upgrade).
 
@@ -117,6 +118,14 @@ By default, a module operates on a single item at a time, but this can be increa
 ### Dropper Module
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
+
+### Extruder Module
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule.png) This module extends and withdraws a row of blocks (from the router's buffer) in the module's configured direction.  By default, the module extends blocks when the router has a redstone signal, and withdraws them when the router has no signal, but a Redstone Enhancement can be added to the module to customise this behaviour.
+
+Using this module, it's possible to build large extending bridges and doorways.  (If you've used the Tinker's Drawbridge from the Tinker's Mechworks mod in 1.7.10, the functionality will be familiar).
+
+You may also wish to disguise the router with a Camouflage Module in this case.
 
 ### Flinger Module
 
