@@ -125,7 +125,9 @@ By default, a module operates on a single item at a time, but this can be increa
 
 Using this module, it's possible to build large extending bridges and doorways.  (If you've used the Tinker's Drawbridge from the Tinker's Mechworks mod in 1.7.10, the functionality will be familiar).
 
-You may also wish to disguise the router with a Camouflage Module in this case.
+* See also the Camouflage Module, which may be useful to hide the router.
+* The default range (i.e. number of blocks which can be placed) is 12, but this can be increased up to 24 with Range Upgrades.
+* If you change the module's direction while it has blocks extended, you may get the router a little confused.  In this case, breaking and replacing the router will help.
 
 ### Flinger Module
 
