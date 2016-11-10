@@ -49,6 +49,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 * See also the [Camouflage Upgrade](Upgrades#camouflage-upgrade), which may be useful to hide the router.
 * The default range (i.e. number of blocks which can be placed) is 12, but this can be increased up to 24 with [Range Upgrades](Upgrades#range-upgrade).
 * If you change the module's direction while it has blocks extended, you may get the router a little confused.  In this case, breaking and replacing the router will help.
+* If you have multiple routers together with Extuder Modules installed (e.g. for a wide door or bridge), you may find the [Sync Upgrade](Upgrades#sync-upgrade) useful to ensure they all run on the same tick.
 
 ### Flinger Module
 
