@@ -42,3 +42,4 @@ This mod is for Minecraft 1.10.2 only.  It _might_ work on 1.9.4 but no support 
     + [Security Upgrade](Upgrades#security-upgrade)
     + [Speed Upgrade](Upgrades#speed-upgrade)
     + [Stack Upgrade](Upgrades#stack-upgrade)
+    + [Sync Upgrade](Upgrades#sync-upgrade)
