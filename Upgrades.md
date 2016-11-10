@@ -36,10 +36,18 @@ Note that for performance reasons, Stack Upgrades should always be preferred ove
 
 ### Security Upgrade
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/securityUpgrade.png) This module, when inserted, will restrict the players who can open the router's GUI.  By default, it only permits the player who crafted the upgrade.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/securityUpgrade.png) This upgrade, when inserted, will restrict the players who can open the router's GUI.  By default, it only permits the player who crafted the upgrade.
 
 * You can add extra players to a Security Upgrade by right-clicking the player with the upgrade in your main hand.
 * You can remove players from a Security Upgrade by shift-right-clicking the player.
 * There is a maximum of 6 additional players per Security Upgrade (so 7 in total, including the creator), but you can install more than one Security Upgrade in a router if necessary.
 * The Security Upgrade does not prevent a router being broken by a player; but since upgrades and modules remain in a broken router, players can't break a router to steal modules/upgrades or reconfigure the router (when the router is placed back down, the Security Upgrade remains installed).  If you want to prevent a router being broken, you may wish to explore other mods' block protection capabilities.
 * There is a non-craftable item called the **Security Override Card** - this can be obtained in creative mode or cheating the item in via JEI etc.  A player who holds one of these in either hand is not affected by any Security Upgrade, and can access any router.
+
+### Sync Upgrade
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/syncUpgrade.png) This upgrade is used to guarantee that two or more routers run at the same time.  The Sync Upgrade has a tuning value of 0 .. 19 (i.e. 1 less than the base router tick rate of 20).  This tuning value can be set by right-clicking the Sync Upgrade to open its GUI, or quickly set to a random value by sneak-right-clicking the upgrade.
+
+Any routers with this upgrade installed, with the tuning value, and which have the same number of Speed Upgrades installed, will *always* run on the same tick.
+
+This is particularly useful if you have a group of routers with [Extruder Modules](Modules#extruder-module) installed, and want to ensure all modules extend/retract at the same time for a pleasing visual appearance.
