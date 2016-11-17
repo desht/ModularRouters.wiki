@@ -42,7 +42,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ### Extruder Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule.png) This module extends and withdraws a row of blocks (from the router's buffer) in the module's configured direction.  By default, the module extends blocks when the router has a redstone signal, and withdraws them when the router has no signal, but a [Redstone Enhancement](Enhancements#redstone-enhancement) can be added to the module to customise this behaviour.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule.png) This module extends and withdraws a row of blocks (from the router's buffer) in the module's configured direction.  By default, the module extends blocks when the router has a redstone signal, and withdraws them when the router has no signal, but a [Redstone Enhancement](Module-Enhancements#redstone-enhancement) can be added to the module to customise this behaviour.
 
 Using this module, it's possible to build large extending bridges and doorways.  (If you've used the Tinker's Drawbridge from the Tinker's Mechworks mod in 1.7.10, the functionality will be familiar).
 
