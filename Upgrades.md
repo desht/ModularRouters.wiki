@@ -48,7 +48,7 @@ Note that for performance reasons, [Stack Upgrades](#stack-upgrade) should be pr
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/syncUpgrade.png) This upgrade is used to guarantee that two or more routers run at the same time.  The Sync Upgrade has a tuning value of 0 .. 19 (i.e. 1 less than the base router tick rate of 20).  This tuning value can be set by right-clicking the Sync Upgrade to open its GUI, or quickly set to a random value by sneak-right-clicking the upgrade.
 
-Any routers with this upgrade installed, with same the tuning value, and with the sahttps://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/me number of [Speed Upgrades](#speed-upgrade) installed, will *always* run on the same tick.  Note that the actual tuning value doesn't matter; it only matters that the value is consistent across the routers you want to synchronise.
+Any routers with this upgrade installed, with same the tuning value, and with the same number of [Speed Upgrades](#speed-upgrade) installed, will *always* run on the same tick.  Note that the actual tuning value doesn't matter; it only matters that the value is consistent across the routers you want to synchronise.
 
 This is particularly useful if you have a group of routers with [Extruder Modules](Modules#extruder-module) installed, and want to ensure all modules extend/retract at the same time for a pleasing visual appearance.
 
