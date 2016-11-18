@@ -28,7 +28,7 @@ By adding Stack Upgrades to a router, this can be increased.  Each Stack Upgrade
 
 ### Speed Upgrade
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) By default, a router ticks every 20 server ticks, or once per second.  On each https://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/tick, every installed module is executed in order, left to right.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) By default, a router ticks every 20 server ticks, or once per second.  On each tick, every installed module is executed in order, left to right.
 
 If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or 10 times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
 
