@@ -2,7 +2,7 @@
 ## Upgrades
 
 While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are five different upgrade types:
-https://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/
+
 ### Camouflage Upgrade
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the module against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
