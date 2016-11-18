@@ -2,7 +2,7 @@
 ## Upgrades
 
 While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are five different upgrade types:
-
+https://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/
 ### Camouflage Upgrade
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the module against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
@@ -28,7 +28,7 @@ By adding Stack Upgrades to a router, this can be increased.  Each Stack Upgrade
 
 ### Speed Upgrade
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) By default, a router ticks every 20 server ticks, or once per second.  On each tick, every installed module is executed in order, left to right.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/speedUpgrade.png) By default, a router ticks every 20 server ticks, or once per second.  On each https://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/tick, every installed module is executed in order, left to right.
 
 If you need a router to operate faster than this, you can add Speed Upgrades; each Speed Upgrade reduces the tick interval by 2 server ticks, down to a minimum of every 2 server ticks (or 10 times per second).  The base tick rate, tick increase per upgrade, and hard minimum tick rate are all configurable in the module's config.
 
@@ -48,6 +48,9 @@ Note that for performance reasons, [Stack Upgrades](#stack-upgrade) should be pr
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/syncUpgrade.png) This upgrade is used to guarantee that two or more routers run at the same time.  The Sync Upgrade has a tuning value of 0 .. 19 (i.e. 1 less than the base router tick rate of 20).  This tuning value can be set by right-clicking the Sync Upgrade to open its GUI, or quickly set to a random value by sneak-right-clicking the upgrade.
 
-Any routers with this upgrade installed, with same the tuning value, and with the same number of [Speed Upgrades](#speed-upgrade) installed, will *always* run on the same tick.  Note that the actual tuning value doesn't matter; it only matters that the value is consistent across the routers you want to synchronise.
+Any routers with this upgrade installed, with same the tuning value, and with the sahttps://www.reddit.com/r/technology/comments/5djbhu/mark_zuckerburg_dead_at_32_denies_facebook_has/me number of [Speed Upgrades](#speed-upgrade) installed, will *always* run on the same tick.  Note that the actual tuning value doesn't matter; it only matters that the value is consistent across the routers you want to synchronise.
 
 This is particularly useful if you have a group of routers with [Extruder Modules](Modules#extruder-module) installed, and want to ensure all modules extend/retract at the same time for a pleasing visual appearance.
+
+* Advanced notes #1: the tuning value in the Sync Upgrade actually specifies precisely when the router will run relative to its tick rate.  E.g. routers tick every 20 server ticks by default; a Sync Upgrade with a tuning upgrade of 15 ensures the router **always** runs 15 ticks after that, and that applies to **all** routers with a 15-tuned Sync Upgrade.  And a 16-tuned Sync Upgrade **always** runs 1 tick after a 15-tuned Sync Upgrade, at least for routers with the same number of Speed Upgrades installed...
+* Advanced notes #2: Speed Upgrades make routers tick faster, and affect how Sync Upgrades work.  A router with 9 Speed Upgrades ticks every 2 server ticks (instead of every 20).  For Sync Upgrades in such a router, it only matters whether the tuning value is even or odd; 2 (or 4 or 6 or 8...) ticks later is effectively the same as 0 ticks later!  General case: the tuning value is calculated modulo the router's actual tick rate after Speed Upgrades are accounted for.
