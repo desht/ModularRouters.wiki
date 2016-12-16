@@ -13,7 +13,7 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidUpgrade.png) This upgrade only affects the [Fluid Module](Modules#fluid-module).  It increases the overall fluid transfer rate of the Item Router (in each direction; to the router and from the router) from the base rate of 50mB/tick by 10mB/tick, up to a maximum of 400mB/tick (all configurable).  Therefore the maximum useful number of Fluid Transfer Upgrades in a router is 35.
 
 ### Muffler Upgrade
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidUpgrade.png) This upgrade can be used to suppress sounds and particle effects made by item routers, and can be useful if a noisy module is regularly running in a place where a player often is.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/mufflerUpgrade.png) This upgrade can be used to suppress sounds and particle effects made by item routers, and can be useful if a noisy module is regularly running in a place where a player often is.
 
 * One or more Muffler Upgrades in a router will disabled all audible effects
 * Two or more will also disabled all particle effects
