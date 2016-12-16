@@ -26,7 +26,9 @@ When a module has the Regulator Enhancement activated, you will see an extra num
 
 _Added in Modular Routers v1.2.0_
 
-This enhancement can only be added to Dropper and Flinger Modules.  Normally, when these modules drop an item into the world, it can be picked up immediately by a player (or an Item Router with a Vacuum Module).  By adding the Pickup Delay enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
+This enhancement can only be added to Dropper and Flinger Modules.  Normally, when these modules drop an item into the world, it can be picked up immediately by a player (or an Item Router with a Vacuum Module).
+
+By adding the Pickup Delay enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
 
 ### Fast Pickup Enhancement
 
