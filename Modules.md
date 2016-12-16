@@ -60,6 +60,24 @@ Using this module, it's possible to build large extending bridges and doorways. 
 * If the module ejects Up or Down, the base yaw is the router's facing direction.  Otherwise the base yaw is taken from the module's direction.
 * Example: a speed of 1.0, pitch/yaw of 0°, and a horizontal module direction, will throw an item along the ground for a distance of about 7 blocks.
 
+### Fluid Module
+
+_Added in Modular Routers v1.2.0_
+
+While Item Routers can't handle fluids directly (they don't have an internal tank), they _can_ manipulate fluids if there is a (single) fluid container item in the buffer.  This includes buckets and any fluid containers added by other mods.
+
+The Fluid Module's GUI allows the transfer direction to be set:
+
+* **Transfer To Router** means the router will try to pull fluids from an adjacent block (either a fluid in the world or a fluid-holding block) into a fluid-holding item in the buffer.
+* **Transfer From Router** means the router will try to push fluids from a fluid-holding item in the buffer to the world; either pouring fluid out, or putting fluid into an adjacent tank.
+
+The GUI also allows the maximum transfer rate to be set.  Note this is the maximum that will be _attempted_, and is still limited by the router's overall transfer rate, which is 1 bucket per second, and the transfer rate of the external fluid or fluid container.
+
+* The Fluid Module's filter slots will only accept fluid-containing items, and will filter by the contained fluid, not by the container item.
+* Adding [Speed Upgrades](Upgrades#speed-upgrade) will not transfer fluids any faster, only more often.  A router with 9 speed upgrades will still only transfer 1 bucket per second, just more often and in smaller quantities.  To increase the overall transfer rate, add [Fluid Transfer Upgrades](Upgrades#fluid-transfer-upgrade).
+* Be very careful tinkering with Fluid Module settings if the router holds any dangerous fluids, such as a lava bucket.  The router will not hesitate to pour lava over you if you get it wrong...
+* Note that you can also connect fluid pipes from other mods to a router, **if** the buffer has a fluid container in it, and pump fluids in and out of the router.  You don't need a Fluid Module installed to do this; Fluid Modules are only required if you want to actively push or pull fluids.
+
 ### Mod Sorter Module
 
 _This module has been deprecated as of v1.1.0, and replaced by the [Mod Filter](Filters#mod-filter).  Existing modules will continue to function, but can no longer be crafted._
