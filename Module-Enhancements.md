@@ -1,6 +1,6 @@
 ## Module Enhancements
 
-Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's recommended to have a recipe display mod such as JEI installed to see what can be crafted.
+Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted.
 
 ### Redstone Enhancement
 
@@ -8,7 +8,7 @@ Normally, a module is run when the router runs, no questions asked.  However, ad
 
 When a module has the Redstone Enhancement activated, you will see an extra button in its GUI for setting its redstone mode, the same as the button in the Item Router's GUI.  The module's tooltip text will also show the current redstone mode.
 
-* Example: get 2 Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, and on a high signal, and the other module to drop to the left, and on a low signal.  With these two modules in a router, the router will drop to the right if it has a redstone signal, and to the left if it doesn't.  Redstone-based item routing.
+* Example: get 2 Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, on a high signal, and the other module to drop to the left, on a low signal.  With these two modules in a router, the router will drop items to the right if it has a redstone signal, and to the left if it doesn't; redstone-based item routing.
 
 ### Regulator Enhancement
 
@@ -16,7 +16,19 @@ The Regulator Enhancement allows for more precise control over how many items ma
 
 When a module has the Regulator Enhancement activated, you will see an extra numeric textfield in its GUI where you can configure a limit.  The module's tooltip text will also show the limit.  This limit is interpreted differently depending on the particular module:
 
-* For the Sender Mk1/2/3 Modules and Player Module (in insert mode), the modules will only send an item to the inventory if there are fewer than the configured number of that item already in the inventory.
-* For the Puller and Player Module (in extract mode), the modules will only pull an item from the inventory if there are more than the configured number of that item in the inventory.
-* For the Dropper, Flinger, Placer & Void Modules, the modules will only run if there are more than the configured number of that item in the router's buffer.
-* For the Breaker & Vacuum Modules, the modules will only run if there are fewer than the configured number of that item in the router's buffer.
+* For the Sender Mk1/2/3 Modules and Player Module (in insert mode), the modules will only send an item to the inventory if there are _fewer_ than the configured number of that item already in the inventory.
+* For the Puller and Player Module (in extract mode), the modules will only pull an item from the inventory if there are _more_ than the configured number of that item in the inventory.
+* For the Dropper, Flinger, Placer & Void Modules, the modules will only run if there are _more_ than the configured number of that item in the router's buffer.
+* For the Breaker & Vacuum Modules, the modules will only run if there are _fewer_ than the configured number of that item in the router's buffer.
+
+### Pickup Delay Enhancement
+
+_Added in Modular Routers v1.2.0_
+
+This enhancement can only be added to Dropper and Flinger Modules.  Normally, when these modules drop an item into the world, it can be picked up immediately by a player (or an Item Router with a Vacuum Module).  By adding the Pickup Delay enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
+
+### Fast Pickup Enhancement
+
+_Added in Modular Routers v1.2.0_
+
+This enhancement can only be added to Vacuum Modules.  Normally, the Vacuum Module respects the pickup delay on dropped items, which is 0 ticks by default for items dropped by Dropper and Flinger Modules (but see the Pickup Delay Enhancement above), and 10 ticks for items dropped by players.  By adding the Fast Pickup enhancement to a Vacuum Module, it will ignore any pickup delay, and pick items up as soon as it runs (assuming it can fit the item into the router's buffer, of course).
