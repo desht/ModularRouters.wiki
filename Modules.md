@@ -64,7 +64,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 _Added in Modular Routers v1.2.0_
 
-[] (https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidModule.png) While Item Routers can't handle fluids directly (they don't have an internal tank), they _can_ manipulate fluids if there is a (single) fluid container item in the buffer.  This includes buckets and any fluid containers added by other mods.
+![] (https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidModule.png) While Item Routers can't handle fluids directly (they don't have an internal tank), they _can_ manipulate fluids if there is a (single) fluid container item in the buffer.  This includes buckets and any fluid containers added by other mods.
 
 The Fluid Module's GUI allows the transfer direction to be set:
 
