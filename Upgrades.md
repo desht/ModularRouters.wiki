@@ -15,8 +15,8 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 ### Muffler Upgrade
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/mufflerUpgrade.png) This upgrade can be used to suppress sounds and particle effects made by item routers, and can be useful if a noisy module is regularly running in a place where a player often is.
 
-* One or more Muffler Upgrades in a router will disabled all audible effects
-* Two or more will also disabled all particle effects
+* One or more Muffler Upgrades in a router will disable all audible effects
+* Two or more will also disable all particle effects
 * Three or more will also disable the router's active animation; the rotating texture on the front face of the router block
 * Note that all sounds and particle effects can also be disabled in the mod config; this upgrade is only useful if sounds/effects have not been disabled.
 
