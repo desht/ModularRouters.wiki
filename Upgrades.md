@@ -9,6 +9,9 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 
 * Not all blocks can be used.  In general, any block with a simple model (doesn't have to be a full cube) will work, but some more complex block models will either refuse to copy or render as a empty cube.
 
+### Fluid Transfer Upgrade
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidUpgrade.png) This upgrade only affects the [Fluid Module](Modules#fluid-module).  It increases the overall fluid transfer rate of the Item Router (in each direction; to the router and from the router) from the base rate of 50mB/tick by 10mB/tick, up to a maximum of 400mB/tick (all configurable).  Therefore the maximum useful number of Fluid Transfer Upgrades in a router is 35.
+
 ### Range Upgrade
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) This upgrade only affects the following modules:
