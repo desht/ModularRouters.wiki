@@ -1,6 +1,6 @@
 ## Module Enhancements
 
-Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted.
+Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted; JEI will add useful descriptions to the output of enhancement recipes.  With JEI installed, you can press 'U' while the mouse is over a module to see what can be crafted with it.
 
 ### Redstone Enhancement
 _Added in Modular Routers v1.1.0_
