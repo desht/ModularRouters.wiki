@@ -78,14 +78,6 @@ The GUI also allows the maximum transfer rate to be set.  Note this is the maxim
 * Be very careful tinkering with Fluid Module settings if the router holds any dangerous fluids, such as a lava bucket.  The router will not hesitate to pour lava over you if you get it wrong...
 * Note that you can also connect fluid pipes from other mods to a router, **if** the buffer has a fluid container in it, and pump fluids in and out of the router.  You don't need a Fluid Module installed to do this; Fluid Modules are only required if you want to actively push or pull fluids.
 
-### Mod Sorter Module
-
-_This module has been deprecated as of v1.1.0, and replaced by the [Mod Filter](Filters#mod-filter).  Existing modules will continue to function, but can no longer be crafted._
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modsorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is an item in the inventory from the same mod as the buffer item.  Note: this is in addition to any filter you may have defined on the module.
-
-See also [Sorter Module](Modules#sorter-module)
-
 ### Placer Module
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/placerModule.png) This module tries to place an item from the router's buffer as a block, adjacent to the router in the module's configured direction.
@@ -133,18 +125,6 @@ Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this m
 ### Sender Module Mk3
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender3Module.png) This top-end sender module operates very much like the Mk2 Sender, but can send to _any_ inventory (in any dimension) with no restrictions!  Note: the target inventory must be chunk-loaded; Modular Routers will not do this for you.
-
-### Sorter Module
-
-_This module has been deprecated as of v1.1.0, and replaced by the [Bulk Item Filter](Filters#bulk-item-filter).  Existing modules will continue to function, but can no longer be crafted._
-
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sorterModule.png) This module will try to place an item from the router's buffer into the adjacent inventory in the module's configured direction.  However, it will _only_ place an item into the inventory if there is already a matching item in the inventory.  Note: this is in _addition_ to any filter you may have defined on the module.
-
-A "match" is considered to occur when the items match, and the metadata matches (although damage is ignored for items with durability).  NBT data is _not_ considered.  So wool of different colours, for example, will not be considered as matching, but a diamond sword will match other diamond swords, even if damaged or enchanted differently.
-
-This can be used to make a very simple early-game sorting system: consider a horizontal row of item routers with chests on top of them.  Each router should have two modules: firstly a Sorter Module sending UP, and secondly a Sender Module Mk1 sending RIGHT (to the next router).  The modules should have Termination ON (unless your routers all have enough Stack Upgrades to process a full stack at once, which is unlikely early-game) to avoid items being wrongly sent along by the Sender Module.  The final router can have a single Sender Mk1 sending UP, to a catch-all chest.
-
-See also [Mod Sorter Module](Modules#modsorter-module)
 
 ### Vacuum Module
 
