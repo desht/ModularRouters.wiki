@@ -3,7 +3,7 @@
 Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted.
 
 ### Redstone Enhancement
-_Added in Modular Routers v1.2.0_
+_Added in Modular Routers v1.1.0_
 
 Normally, a module is run when the router runs, no questions asked.  However, adding the Redstone Enhancement to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
 
@@ -12,6 +12,7 @@ When a module has the Redstone Enhancement activated, you will see an extra butt
 * Example: get 2 Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, on a high signal, and the other module to drop to the left, on a low signal.  With these two modules in a router, the router will drop items to the right if it has a redstone signal, and to the left if it doesn't; redstone-based item routing.
 
 ### Regulator Enhancement
+_Added in Modular Routers v1.1.0_
 
 The Regulator Enhancement allows for more precise control over how many items may be sent to or pulled from an inventory, or the router's buffer.
 
