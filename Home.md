@@ -13,6 +13,7 @@ This mod is for Minecraft 1.10.2 only.  It _might_ work on 1.9.4 but no support 
     + [The Buffer](The-Item-Router#the-buffer)
     + [Redstone Mode](The-Item-Router#redstone-mode)
     + [Eco Mode](The-Item-Router#eco-mode)
+    + [Energy and Fluids](The-Item-Router#energy-and-fluids)
   * [Modules](Modules)
     + [Breaker Module](Modules#breaker-module)
     + [Detector Module](Modules#detector-module)
