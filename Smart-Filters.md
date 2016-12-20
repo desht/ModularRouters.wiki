@@ -14,6 +14,16 @@ There are currently three types of smart filter (more may be added in future):
 * Right-click the filter to open a GUI showing the items currently in the filter.  You can Shift+Right-click any item to delete it from the filter, or press the red 'X' button to clear the filter.
 * When the filter is in a module that is in a router, you can open its GUI by middle-clicking it (or pressing 'C' over it).  When the module has a valid inventory targeted, two extra buttons on the GUI are available: a green '+' button to Merge the target inventory, and a blue '=' button to Load the target inventory.
 
+### Inspection Filter
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/inspectionFilter.png) This filter allows for matching of items by various miscellaneous properties of the item.  The current inspections supported are:
+
+* For fluid container items (buckets, tanks...), the fluid level as a percentage.
+* For energy container items (batteries, powered tools...), the energy level as a percentage.
+* The highest enchantment level of enchantments on the item (can be used to filter out enchanted items, e.g. from a mob farm)
+* The durability of items (tools, weapons) as a percentage of the max durability.
+
+This filter can be useful to automatically pull out damaged or discharged items for repair/recharging etc.
+
 ### Mod Filter
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modFilter.png) This filter allows for matching of items by their mod.  Up to 6 mods can be added per installed filter.
