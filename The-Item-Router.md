@@ -26,7 +26,7 @@ A comparator placed against a router will measure the number of items in the buf
 
 ### Eco Mode
 
-To the left of the redstone mode button is a button with a little green leaf icon, crossed out by default.  This button lets you put the router into **Eco Mode**.  This is a CPU-saving mechanism, whereby a router in Eco Mode will slow itself down if it hasn't processed an item in a certain length of time - by default 15 seconds, but you can change that in the mod config.  Instead of running every second (or faster with Speed Upgrades), a slowed-down router will only run every 5 seconds (by default - again, configurable).  Once an item gets processed, the router will return to running at full speed.
+To the left of the redstone mode button is a button with a little  for each enhancement.  green leaf icon, crossed out by default.  This button lets you put the router into **Eco Mode**.  This is a CPU-saving mechanism, whereby a router in Eco Mode will slow itself down if it hasn't processed an item in a certain length of time - by default 15 seconds, but you can change that in the mod config.  Instead of running every second (or faster with Speed Upgrades), a slowed-down router will only run every 5 seconds (by default - again, configurable).  Once an item gets processed, the router will return to running at full speed.
 
 When should you use Eco Mode?  You will see the greatest benefits when:
 
@@ -36,3 +36,13 @@ When should you use Eco Mode?  You will see the greatest benefits when:
 * You're playing on a multiplayer server.  It certainly doesn't hurt to use Eco Mode in singleplayer, but it's less important. 
 
 You don't _need_ to use Eco Mode at all, but applied judiciously, it can help reduce CPU load on busy servers, making for a better experience for everyone.
+
+### Energy and Fluids
+
+As of Modular Routers v1.2.0, item routers have the ability to manipulate the fluid and energy levels of containing items, e.g. batteries and tanks.
+
+* When an energy-containing item is in the router's buffer, energy cables from other mods will connect to the item router, and can supply energy to the item in the buffer.  You can charge battery items in this way.
+
+* When a fluid-containing item is in the router's buffer, fluid cables from other mods will connect to the item router and can be used to insert or extract fluids for that item.
+
+* See also the [Fluid Module](Modules#fluid-module) and [Fluid Transfer Upgrade](Upgrades#fluid-transfer-upgrade).
