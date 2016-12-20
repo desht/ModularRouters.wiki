@@ -21,6 +21,7 @@ When a module has the Regulator Enhancement activated, you will see an extra num
 * For the Puller and Player Module (in extract mode), the modules will only pull an item from the inventory if there are _more_ than the configured number of that item in the inventory.
 * For the Dropper, Flinger, Placer & Void Modules, the modules will only run if there are _more_ than the configured number of that item in the router's buffer.
 * For the Breaker & Vacuum Modules, the modules will only run if there are _fewer_ than the configured number of that item in the router's buffer.
+* For the Fluid Module, the limit is a percentage of the target tank's capacity rather than a number of items.  When pulling fluid from the target, the module will only run if there is _more_ fluid than the configured percentage, and when pushing fluid to the target, the module will only run if there is _less_ fluid than the configured percentage. 
 
 ### Pickup Delay Enhancement
 
