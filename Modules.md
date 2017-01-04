@@ -50,6 +50,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 * The default range (i.e. number of blocks which can be placed) is 12, but this can be increased up to 24 with [Range Upgrades](Upgrades#range-upgrade).
 * If you change the module's direction while it has blocks extended, you may get the router a little confused.  In this case, breaking and replacing the router will help.
 * If you have multiple routers together with Extuder Modules installed (e.g. for a wide door or bridge), you may find the [Sync Upgrade](Upgrades#sync-upgrade) useful to ensure they all run on the same tick.
+* The Extruder (like the [Placer](#placer-module)) can also plant crop seeds on farmland.
 
 ### Flinger Module
 
@@ -85,6 +86,7 @@ The GUI also allows the maximum transfer rate to be set.  Note this is the maxim
 * If the item isn't a block or the destination block is obstructed, nothing will be done.
 * Normal Minecraft placement rules are followed; e.g. sugar cane can only be placed next to water on sand/dirt.
 * Fluid blocks will be replaced, as will replaceable blocks such as tall grass.
+* The Placer module can plant seeds on farmland.
 
 ### Player Module
 
