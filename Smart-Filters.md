@@ -8,7 +8,7 @@ There are currently three types of smart filter (more may be added in future):
 
 ### Bulk Item Filter
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/bulkitemFilter.png) This filter allows for high-performance matching of up to 54 different items.  The only restriction is that the Bulk Item Filter does not do NBT or Ore Dictionary matching (although this may be added in a later release of Modular Routers).
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/bulkitemFilter.png) This filter allows for high-performance matching of up to 54 different items, including NBT and Ore Dictionary matching _(as of v1.2.0)_.
 
 * Sneak+Right-click this filter against any inventory-holding block to merge a copy of that's blocks contents into the filter.
 * Right-click the filter to open a GUI showing the items currently in the filter.  You can Shift+Right-click any item to delete it from the filter, or press the red 'X' button to clear the filter.
