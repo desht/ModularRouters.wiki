@@ -1,11 +1,11 @@
 ## Module Enhancements
 
-Module Enhancements are a way of adding extra functionality to an individual module, generally by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted; JEI will add useful descriptions to the output of enhancement recipes.  With JEI installed, you can press 'U' while the mouse is over a module to see what can be crafted with it.
+Module Enhancements are a way of adding extra functionality to an individual module by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted; JEI will add useful tooltip descriptions to the output of enhancement recipes.  With JEI installed, you can press 'U' while the mouse is over a module to see what can be crafted with it.
 
 ### Redstone Enhancement
 _Added in Modular Routers v1.1.0_
 
-Normally, a module is run when the router runs, no questions asked.  However, adding the Redstone Enhancement to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
+Normally, a module is run when the router runs, no questions asked.  However, adding the **Redstone Enhancement** to a module gives it individual control over when it runs based on the router's redstone signal level, and separate from any other mods in the router.
 
 When a module has the Redstone Enhancement activated, you will see an extra button in its GUI for setting its redstone mode, the same as the button in the Item Router's GUI.  The module's tooltip text will also show the current redstone mode.
 
@@ -14,7 +14,7 @@ When a module has the Redstone Enhancement activated, you will see an extra butt
 ### Regulator Enhancement
 _Added in Modular Routers v1.1.0_
 
-The Regulator Enhancement allows for more precise control over how many items may be sent to or pulled from an inventory, or the router's buffer.
+The **Regulator Enhancement** allows for more precise control over how many items may be sent to or pulled from an inventory, or the router's buffer.
 
 When a module has the Regulator Enhancement activated, you will see an extra numeric textfield in its GUI where you can configure a limit.  The module's tooltip text will also show the limit.  This limit is interpreted differently depending on the particular module:
 
@@ -30,7 +30,7 @@ _Added in Modular Routers v1.2.0_
 
 This enhancement can only be added to Dropper and Flinger Modules.  Normally, when these modules drop an item into the world, it can be picked up immediately by a player (or an Item Router with a Vacuum Module).
 
-By adding the Pickup Delay enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
+By adding the **Pickup Delay** enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
 
 ### Fast Pickup Enhancement
 
@@ -38,6 +38,6 @@ _Added in Modular Routers v1.2.0_
 
 This enhancement can only be added to Vacuum Modules.  Normally, the Vacuum Module respects the pickup delay on dropped items, which is 0 ticks by default for items dropped by Dropper and Flinger Modules (but see the Pickup Delay Enhancement above), 40 ticks for items dropped by players, and 10 ticks for items dropped by other means (e.g. sheep shearing).
 
-By adding the Fast Pickup enhancement to a Vacuum Module, it will ignore any pickup delay, and pick items up as soon as it runs (assuming it can fit the item into the router's buffer, of course).
+By adding the **Fast Pickup** enhancement to a Vacuum Module, it will ignore any pickup delay, and pick items up as soon as it runs (assuming it can fit the item into the router's buffer, of course).
 
 The Pickup Delay and Fast Pickup Enhancements can be useful in conjunction if you want to ensure that items dropped from an item router are always picked up by a Vacuum Module, and not accidentally by nearby players.
