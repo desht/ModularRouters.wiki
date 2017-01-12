@@ -43,6 +43,7 @@ This mod is for Minecraft 1.10.2 only.  It _might_ work on 1.9.4 but no support 
     + [Mod Filter](Smart-Filters#mod-filter)
     + [Regex Filter](Smart-Filters#regex-filter)
   * [Upgrades](Upgrades)
+    + [Blast Upgrade](Upgrades#blast-upgrade)
     + [Camouflage Upgrade](Upgrades#camouflage-upgrade)
     + [Fluid Transfer Upgrade](Upgrades#fluid-transfer-upgrade)
     + [Muffler Upgrade](Upgrades#muffler-upgrade)
