@@ -1,7 +1,7 @@
 
 ## Upgrades
 
-While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are 8 different upgrade types:
+While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are 9 different upgrade types:
 
 ### Blast Upgrade
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/blastUpgrade.png) This upgrade makes the router fully immune to explosion damage, and also to being destroyed by boss mobs.
