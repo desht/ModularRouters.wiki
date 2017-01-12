@@ -25,6 +25,7 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/rangeUpgrade.png) This upgrade only affects the following modules:
 
 * Extruder Module
+* Puller Module Mk2
 * Sender Module Mk1
 * Sender Module Mk2
 * Vacuum Module
