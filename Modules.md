@@ -109,8 +109,10 @@ Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this m
 ### Puller Module Mk2
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/puller2Module.png) This behaves like the Puller Mk1, but can pull items from non-adjacent inventories:
 
-* The inventory can be up to 12 blocks away (up to [Range Upgrades](Upgrades#range-upgrade))
-* Direct line of sight is not required
+* The inventory can be up to 12 blocks away (up to [Range Upgrades](Upgrades#range-upgrade)).
+* Clear line of sight is _not_ required.
+* To select the target inventory, Sneak-Right-click the target with the Puller Mk2 module in hand.  You will get a confirmation message.
+* If you need to check where a Puller Mk2 is configured to, Left-click with the module in hand, and a particle effect will stream toward the target inventory (the co-ordinates of the target are also shown in the module item's tooltip).
 
 ### Sender Module Mk1
 
@@ -126,9 +128,8 @@ Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this m
 
 * The target inventory can be up to 24 blocks away (up to 48 with [Range Upgrades](Upgrades#range-upgrade) )
 * Clear line of sight is _not_ required
-* To select the target inventory, Shift-Right-click the target with the Sender Mk2 module in hand.  You will get a confirmation message.
+* To select the target inventory, Sneak-Right-click the target with the Sender Mk2 module in hand.  You will get a confirmation message.
 * If you need to check where a Sender Mk2 is configured to, Left-click with the module in hand, and a particle effect will stream toward the target inventory (the co-ordinates of the target are also shown in the module item's tooltip).
-* The Direction setting is ignored by this module.
 
 ### Sender Module Mk3
 
