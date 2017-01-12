@@ -9,7 +9,7 @@ Normally, a module is run when the router runs, no questions asked.  However, ad
 
 When a module has the Redstone Enhancement activated, you will see an extra button in its GUI for setting its redstone mode, the same as the button in the Item Router's GUI.  The module's tooltip text will also show the current redstone mode.
 
-* Example: get 2 Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, on a high signal, and the other module to drop to the left, on a low signal.  With these two modules in a router, the router will drop items to the right if it has a redstone signal, and to the left if it doesn't; redstone-based item routing.
+* Example: take two Dropper Modules, and add the Redstone Enhancement to both of them.  Configure one module to drop to the right, on a high signal, and the other module to drop to the left, on a low signal.  With these two modules in a router, the router will drop items to the right if it has a redstone signal, and to the left if it doesn't; redstone-based item routing.
 
 ### Regulator Enhancement
 _Added in Modular Routers v1.1.0_
