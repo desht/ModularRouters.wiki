@@ -102,9 +102,15 @@ The Player Module is keyed to a specific player; the item tooltip shows the owne
 
 Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
 
-### Puller Module
+### Puller Module Mk1
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) This module tries to pull the first eligible item from the inventory in its configured direction into the router's buffer.  If the buffer is full or contains something that stacks with nothing in the inventory, nothing will be pulled.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/pullerModule.png) This module tries to pull the first eligible item from the adjacent inventory in its configured direction into the router's buffer.  If the buffer is full or contains something that stacks with nothing in the inventory, nothing will be pulled.
+
+### Puller Module Mk2
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/puller2Module.png) This behaves like the Puller Mk1, but can pull items from non-adjacent inventories:
+
+* The inventory can be up to 12 blocks away (up to [Range Upgrades](Upgrades#range-upgrade))
+* Direct line of sight is not required
 
 ### Sender Module Mk1
 
@@ -118,7 +124,7 @@ Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this m
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/sender2Module.png) This more powerful sender module tries to send an item from the router's buffer to a nearby inventory:
 
-* The target inventory can be up to 16 blocks away (up to 32 with [Range Upgrades](Upgrades#range-upgrade) )
+* The target inventory can be up to 24 blocks away (up to 48 with [Range Upgrades](Upgrades#range-upgrade) )
 * Clear line of sight is _not_ required
 * To select the target inventory, Shift-Right-click the target with the Sender Mk2 module in hand.  You will get a confirmation message.
 * If you need to check where a Sender Mk2 is configured to, Left-click with the module in hand, and a particle effect will stream toward the target inventory (the co-ordinates of the target are also shown in the module item's tooltip).
