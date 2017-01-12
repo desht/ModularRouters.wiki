@@ -3,6 +3,9 @@
 
 While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are 8 different upgrade types:
 
+### Blast Upgrade
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/blastUpgrade.png) This upgrade makes the router fully immune to explosion damage, and also from being destroyed by boss mobs.
+
 ### Camouflage Upgrade
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/camouflageUpgrade.png) This upgrade allows you to disguise the router as another block.  Sneak+Right-click the module against a block to record that block on the camouflage upgrade.  When inserted into a router, that router will take on the appearance of the recorded block.
