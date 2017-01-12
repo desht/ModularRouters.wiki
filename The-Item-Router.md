@@ -2,7 +2,7 @@
 
 ![Item Router will Puller and Dropper modules installed](https://github.com/desht/ModularRouters/blob/master/images/router_gui.png)
 
-The Item Router is the centre of the system: it has a single buffer slot for items, nine module slots, and four upgrade slots.  You can right-click an Item Router to open its GUI.
+The Item Router is the centre of the system: it has a single buffer slot for items, nine module slots, and five upgrade slots.  You can right-click an Item Router to open its GUI.
 
 ### The Buffer
 
