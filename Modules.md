@@ -8,9 +8,9 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ![](https://github.com/desht/ModularRouters/blob/master/images/module_gui.png)
 
-1. The filter.  All modules have a 9-slot filter interface where you can add ghost items.  The module will _only_ operate on items which match items in the filter.
+1. The filter.  All modules have a 9-slot filter interface where you can add ghost items.
 
-2. Whitelist/Blacklist toggle.  A blacklist with no items in the filter will match everything; a whitelist with no items will match nothing. 
+2. Whitelist/Blacklist toggle.  When whitelisting, the module will only operate on items which match an item in the filter; when blacklisting, the module will only operate on items which _don't_ match any item in the filter.
 
 3. Match/Ignore Metadata.  This allows matching or ignoring of items' damage values; either the damage on a item with durability, or the metadata on items such as wool.  Example: if you select Ignore Metadata and put wool in the filter, the module will work on wool of _any_ colour.
 
@@ -22,7 +22,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 7. Direction.  Most modules need a direction to operate in; e.g. to know where to send an item, which block to break, where to place a block...  The default direction is **None**, and in most (but not all) cases a module with a direction of None will do nothing, so you will need to explicitly configure a direction here.  Directions are always relative to the router's facing (except that a router only faces horizontally so Up and Down are always absolute).  This section will be blank for modules which don't need a direction, e.g. Sender Mk2/Mk3, Player, Void...
 
-8. Extras. Some modules may have some extra controls for configurable certain module-specific settings. E.g. in the above example, the Detector Module has controls for setting the redstone signal level and whether to emit a strong or weak signal.  This section will be blank for modules which don't have any module-specific settings.
+8. Extras. Some modules have some extra controls for configuring module-specific settings. E.g. in the above example, the Detector Module has controls for setting the redstone signal level and whether to emit a strong or weak signal.  This section is blank for modules which don't have any module-specific settings.
 
 ### Breaker Module
 
