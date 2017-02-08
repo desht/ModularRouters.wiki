@@ -101,7 +101,7 @@ A good use-case for this module would be to extract ores/cobblestone/dirt etc. f
 
 The Player Module is keyed to a specific player; the item tooltip shows the owner.  This is set to the player who initially crafted the module, but can be overridden by holding the module and sneak-right-clicking it.  You might also need to do this if you obtained the module by other means (creative, JEI cheat mode...).
 
-Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this module is probably wise; you don't want a hostile player stealing this module...
+Using a [Security Upgrade](Upgrades#security-upgrade) in conjunction with this module is probably wise on PvP servers; you don't want a hostile player stealing this module...
 
 ### Puller Module Mk1
 
