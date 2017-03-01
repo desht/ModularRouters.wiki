@@ -2,7 +2,7 @@
 
 Modules specify what an Item Router does.  A router can have up to nine modules installed, and every router tick (which is every 20 server ticks or 1 second by default, but see [Speed Upgrades](Upgrades#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
-There are 17 module types, each of which operates on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) or middle-clicking while the mouse is over an installed module in the router's GUI.
+There are many module types, each of which operate on the router's buffer in a specific way.  All modules have a common configuration interface, which can be accessed by right-clicking with the module in hand, or by pressing the 'C' key (configurable) or middle-clicking while the mouse is over an installed module in the item router's GUI.
 
 By default, a module operates on a single item at a time, but this can be increased with one or more [Stack Upgrades](Upgrades#stack-upgrade).
 
