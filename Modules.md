@@ -55,9 +55,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 ### Extruder Module Mk2
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruder2Module.png)
-
-This module behaves rather like the Extruder Module Mk1, but with some important differences:
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruder2Module.png) This module behaves rather like the Extruder Module Mk1, but with some important differences:
 
 * The Mk2 module doesn't place items from the router's buffer, but rather from a template defined within the module itself.
 * This template appears on the right-hand side of the module's GUI, has 9 slots, and can have multiple items per slot.  Items placed in the template are "ghost" items.
