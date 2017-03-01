@@ -40,7 +40,7 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
 
-### Extruder Module
+### Extruder Module Mk1
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule.png) This module extends and withdraws a row of blocks (from the router's buffer) in the module's configured direction.  By default, the module extends blocks when the router has a redstone signal, and withdraws them when the router has no signal, but a [Redstone Enhancement](Module-Enhancements#redstone-enhancement) can be added to the module to customise this behaviour.
 
@@ -52,6 +52,17 @@ Using this module, it's possible to build large extending bridges and doorways. 
 * If you break the router while blocks are extended, it won't remember that, and you'll need to manually remove those blocks.
 * If you have multiple routers together with Extruder Modules installed (e.g. for a wide door or bridge), you may find the [Sync Upgrade](Upgrades#sync-upgrade) useful to ensure they all run on the same tick.
 * The Extruder (like the [Placer](#placer-module)) can also plant crop seeds on farmland, and cocoa beans on an adjacent jungle log.
+
+### Extruder Module Mk2
+
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule2.png)
+
+This module behaves rather like the Extruder Module Mk1, but with some important differences:
+
+* The Mk2 module doesn't place items from the router's buffer, but rather from a template defined within the module itself.
+* This template appears on the right-hand side of the module's GUI, has 9 slots, and can have multiple items per slot.  Items placed in the template are "ghost" items.
+* Blocks extruded are "virtual" - effectively created out of nowhere, but drop nothing when broken and can't be crafted normally.
+* Therefore, this module isn't suitable for farming like the Extruder Mk1, but can be used to place doors/bridges etc. with more complex patterns than the Mk1 could.
 
 ### Flinger Module
 
