@@ -30,7 +30,7 @@ _Added in Modular Routers v1.2.0_
 
 This enhancement can only be added to Dropper and Flinger Modules.  Normally, when these modules drop an item into the world, it can be picked up immediately by a player (or an Item Router with a Vacuum Module).
 
-By adding the **Pickup Delay** enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly (but cannot be removed!)
+By adding the **Pickup Delay** enhancement, the delay before pickup is allowed can be increased by 10 ticks (0.5 seconds).  This enhancement can be added to a module repeatedly; if you need to remove it, you can craft the module by itself to reset it (but note that this also resets all other data stored on the module!)
 
 ### Fast Pickup Enhancement
 
