@@ -55,7 +55,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 ### Extruder Module Mk2
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruderModule2.png)
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/extruder2Module.png)
 
 This module behaves rather like the Extruder Module Mk1, but with some important differences:
 
