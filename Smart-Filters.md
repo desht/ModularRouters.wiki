@@ -10,23 +10,26 @@ There are currently three types of smart filter (more may be added in future):
 
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/bulkitemFilter.png) This filter allows for high-performance matching of up to 54 different items, including NBT and Ore Dictionary matching _(as of v1.2.0)_.
 
-* Sneak+Right-click this filter against any inventory-holding block to merge a copy of that's blocks contents into the filter.
-* Right-click the filter to open a GUI showing the items currently in the filter.  You can Shift+Right-click any item to delete it from the filter, or press the red 'X' button to clear the filter.
-* When the filter is in a module that is in a router, you can open its GUI by middle-clicking it (or pressing 'C' over it).  When the module has a valid inventory targeted, two extra buttons on the GUI are available: a green '+' button to Merge the target inventory, and a blue '=' button to Load the target inventory.
+The Bulk Item Filter can be configured in several ways:
+
+1. Sneak+Right-click this filter against any inventory to merge a copy of that inventory's contents into the filter.
+1. Right-click the filter to open a GUI showing the items currently in the filter.  You can add (copies of) items to the filter here, click items to remove them, or press the red 'X' button to clear the filter completely.
+1. When the filter is in a module that is in a router, you can open its GUI by middle-clicking it (or pressing 'C' over it).  **IF** the module has a valid inventory targeted, two extra buttons appear on the GUI: a green '+' button to Merge the target inventory's items, and a blue '=' button to Load the target inventory's items (replacing the current filter's contents).  This is particularly useful combined with a Sender Module for sorting systems, since the filter remembers what should be in an inventory.
 
 ### Inspection Filter
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/inspectionFilter.png) This filter allows for matching of items by various miscellaneous properties of the item.  The current inspections supported are:
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/inspectionFilter.png) This filter allows for matching of items by various miscellaneous integer properties of the item.  The current inspections supported are:
 
 * For fluid container items (buckets, tanks...), the fluid level as a percentage.
 * For energy container items (batteries, powered tools...), the energy level as a percentage.
 * The highest enchantment level of enchantments on the item (can be used to filter out enchanted items, e.g. from a mob farm)
 * The durability of items (tools, weapons) as a percentage of the max durability.
+* For edible items, the food value as the number of half-shanks restored (e.g. steak has a value of 8).
 
 This filter can be useful to automatically pull out damaged or discharged items for repair/recharging etc.
 
 ### Mod Filter
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modFilter.png) This filter allows for matching of items by their mod.  Up to 6 mods can be added per installed filter.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/modFilter.png) This filter allows for matching of items by the mod they belong to.  Up to 6 mods can be added per installed filter.
 
 * Right-click the filter to open its GUI (or middle-click/C on a filter which is installed in a module).
 * Drop any item into the item slot in the top-left corner of the GUI.  The item's mod name will be displayed to the right.  Click the '+' button to add to the mod list below.
@@ -41,5 +44,5 @@ This filter can be useful to automatically pull out damaged or discharged items 
 * Type any filter into the textfield at the top of the filter, and press Return or click the green '+' button.  Your regex will be added to the list, assuming it's a legal regular expression.  You can have up to 6 regular expressions in one filter.
 * Click the red 'X' next to any regex to remove it from the list.
 * Matches are case-insensitive.
-* Example: adding a regex of 'red' will matching any items with 'red' in their name (redstone, red stained glass, rose red).  Unfortunately, it will also match 'powered lamp', but you can avoid this by using a regex of '\bred' - the '\b' sequence means "match only at a word boundary".
-* Example: configure a player module to extract from the player's main inventory, and put a regex filter of '\bore' in the module.  This can be used to extract any ores from your inventory, regardless of where you are, into your ore processing system.
+* Example: adding a regex of 'ore' will matching any items with 'ore' in their name ("iron ore", "gold ore", "redstone ore").  Unfortunately, it will also match "Drill Core" (hi Ellpeck), but you can avoid this by using a regex of '\bore' - the '\b' sequence means _match only at a word boundary_.
+* Example: configure a [Player Module](Modules#player-module) to extract from the player's main inventory, and put a regex filter of '\bore' in the module.  This can be used to extract any ores from your inventory, regardless of where you are, into your ore processing system.
