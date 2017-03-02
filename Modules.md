@@ -61,6 +61,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 * This template appears on the right-hand side of the module's GUI, has 9 slots, and can have multiple items per slot.  Items placed in the template are "ghost" items.
 * Blocks extruded are "virtual" - effectively created out of nowhere, but drop nothing when broken and can't be crafted normally.
 * Therefore, this module isn't suitable for farming like the Extruder Mk1, but can be used to place doors/bridges etc. with more complex patterns than the Mk1 could.
+* The default range for the Extruder Mk2 is 24 blocks, which can be increased to 48 with [Range Upgrades](Upgrades#range-upgrade).
 
 ### Flinger Module
 
