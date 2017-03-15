@@ -45,4 +45,6 @@ As of Modular Routers v1.2.0, item routers have the ability to manipulate the fl
 
 * When a fluid-containing item is in the router's buffer, fluid cables from other mods will connect to the item router and can be used to insert or extract fluids for that item.
 
+* The [Inspection Filter](Smart-Filters#inspection-filter) can filter energy and fluid-containing items by the level of energy/fluid they contain.
+
 * See also the [Fluid Module](Modules#fluid-module) and [Fluid Transfer Upgrade](Upgrades#fluid-transfer-upgrade).
