@@ -4,7 +4,7 @@ Filters are craftable items which can be inserted into a module's filter slots l
 
 Note that when a smart filter is added to a module, only a copy of that filter is added.  That copy can be configured while installed (by middle-clicking it in the module's GUI, or pressing 'C' while the mouse is over it) and the original - real - filter item will not be affected.  This means that in theory you only need one of each type of filter item (you can install the same item in multiple modules), but in practice it may be more convenient to have several of each.
 
-There are currently three types of smart filter (more may be added in future):
+There are currently four types of smart filter (more may be added in future):
 
 ### Bulk Item Filter
 
