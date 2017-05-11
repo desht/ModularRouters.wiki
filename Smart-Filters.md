@@ -25,7 +25,9 @@ The Bulk Item Filter can be configured in several ways:
 * The durability of items (tools, weapons) as a percentage of the max durability.
 * For edible items, the food value as the number of half-shanks restored (e.g. steak has a value of 8).
 
-This filter can be useful to automatically pull out damaged or discharged items for repair/recharging etc.
+For items which don't have the inspected property at all, the returned value will always be 0, e.g. a piece of cobblestone has a food value of 0.
+
+This filter can be useful to automatically pull out damaged or discharged items for repair/recharging, etc.
 
 ### Mod Filter
 
