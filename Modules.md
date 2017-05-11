@@ -65,7 +65,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 ### Flinger Module
 
-![] (https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/flingerModule.png) This module behaves like the dropper module, except that it also imparts a configurable velocity to the dropped item, potentially throwing the item a considerable distance.  You can adjust the item's speed, pitch and yaw via the module's GUI.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/flingerModule.png) This module behaves like the dropper module, except that it also imparts a configurable velocity to the dropped item, potentially throwing the item a considerable distance.  You can adjust the item's speed, pitch and yaw via the module's GUI.
 
 * Pitch and Yaw are in degrees, relative to a *base* pitch or yaw.
 * If the module ejects Up or Down, the base pitch is +90° or -90°, respectively.  Otherwise, the base pitch is 0°.
@@ -76,7 +76,7 @@ Using this module, it's possible to build large extending bridges and doorways. 
 
 _Added in Modular Routers v1.2.0_
 
-![] (https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidModule.png) While Item Routers can't handle fluids directly (they don't have an internal tank), they _can_ manipulate fluids if there is a (single) fluid container item in the buffer.  This includes buckets and any fluid containers added by other mods.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/fluidModule.png) While Item Routers can't handle fluids directly (they don't have an internal tank), they _can_ manipulate fluids if there is a (single) fluid container item in the buffer.  This includes buckets and any fluid containers added by other mods.
 
 The Fluid Module's GUI allows the transfer direction to be set:
 
