@@ -6,7 +6,7 @@
 * [Eco Mode](The-Item-Router#eco-mode)
 * [Energy and Fluids](The-Item-Router#energy-and-fluids)
 
-## The Item Router
+## Overview
 
 ![Item Router will Puller and Dropper modules installed](https://github.com/desht/ModularRouters/blob/master/images/router_gui.png)
 
