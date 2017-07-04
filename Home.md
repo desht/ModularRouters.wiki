@@ -8,10 +8,9 @@ This mod is for Minecraft 1.10.2, 1.11.2 & 1.12.  The 1.10.2 release _might_ wor
 
 ## Table of Contents
 
-- [ModularRouters Wiki](#modularrouters-wiki)
-  * [The Item Router](The-Item-Router)
-  * [Modules](Modules)
-  * [Module Augments](Module-Augments) _(v3.0.0+)_
-  * [Module Enhancements](Module-Enhancements) _(v1.x and v2.x)_
-  * [Smart Filters](Smart-Filters)
-  * [Upgrades](Upgrades)
+* [The Item Router](The-Item-Router)
+* [Modules](Modules)
+* [Module Augments](Module-Augments) _(v3.0.0+)_
+* [Module Enhancements](Module-Enhancements) _(v1.x and v2.x)_
+* [Smart Filters](Smart-Filters)
+* [Upgrades](Upgrades)
