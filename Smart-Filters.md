@@ -1,4 +1,12 @@
-## Smart Filters
+## Contents
+
+* [Overview](#overview)
+* [Bulk Item Filter](Smart-Filters#bulk-item-filter)
+* [Inspection Filter](Smart-Filters#inspection-filter)
+* [Mod Filter](Smart-Filters#mod-filter)
+* [Regex Filter](Smart-Filters#regex-filter)
+
+## Overview
 
 Filters are craftable items which can be inserted into a module's filter slots like any other item, but which have various sophisticated item matching functionality.  Filters were added in v1.1.0 of Modular Routers.
 
