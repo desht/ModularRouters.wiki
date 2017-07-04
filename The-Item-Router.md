@@ -4,6 +4,11 @@
 
 The Item Router is the centre of the system: it has a single buffer slot for items, nine module slots, and five upgrade slots.  You can right-click an Item Router to open its GUI.
 
+* [The Buffer](The-Item-Router#the-buffer)
+* [Redstone Mode](The-Item-Router#redstone-mode)
+* [Eco Mode](The-Item-Router#eco-mode)
+* [Energy and Fluids](The-Item-Router#energy-and-fluids)
+
 ### The Buffer
 
 The Item Router has a single-slot buffer for items.  Why only a single slot?  The router is intended to move items around, not store them.  However, if you want to use it as a 1-slot chest, you can; its inventory is fully accessible by vanilla hoppers and any other mods piping systems.
