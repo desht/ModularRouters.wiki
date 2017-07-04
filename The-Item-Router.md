@@ -1,13 +1,17 @@
+## Contents
+
+* [Overview](The-Item-Router#overview)
+* [The Buffer](The-Item-Router#the-buffer)
+* [Redstone Mode](The-Item-Router#redstone-mode)
+* [Eco Mode](The-Item-Router#eco-mode)
+* [Energy and Fluids](The-Item-Router#energy-and-fluids)
+
 ## The Item Router
 
 ![Item Router will Puller and Dropper modules installed](https://github.com/desht/ModularRouters/blob/master/images/router_gui.png)
 
 The Item Router is the centre of the system: it has a single buffer slot for items, nine module slots, and five upgrade slots.  You can right-click an Item Router to open its GUI.
 
-* [The Buffer](The-Item-Router#the-buffer)
-* [Redstone Mode](The-Item-Router#redstone-mode)
-* [Eco Mode](The-Item-Router#eco-mode)
-* [Energy and Fluids](The-Item-Router#energy-and-fluids)
 
 ### The Buffer
 
