@@ -1,4 +1,24 @@
-## Modules
+## Contents
+
+* [Overview](Modules#overview)
+* [Breaker Module](Modules#breaker-module)
+* [Detector Module](Modules#detector-module)
+* [Dropper Module](Modules#dropper-module)
+* [Extruder Module Mk1](Modules#extruder-module-mk1)
+* [Extruder Module Mk2](Modules#extruder-module-mk2)
+* [Flinger Module](Modules#flinger-module)
+* [Fluid Module](Modules#fluid-module)
+* [Placer Module](Modules#placer-module)
+* [Player Module](Modules#player-module)
+* [Puller Module Mk1](Modules#puller-module-mk1)
+* [Puller Module Mk2](Modules#puller-module-mk2)
+* [Sender Module Mk1](Modules#sender-module-mk1)
+* [Sender Module Mk2](Modules#sender-module-mk2)
+* [Sender Module Mk3](Modules#sender-module-mk3)
+* [Vacuum Module](Modules#vacuum-module)
+* [Void Module](Modules#void-module)
+
+## Overview
 
 Modules specify what an Item Router does.  A router can have up to nine modules installed, and every router tick (which is every 20 server ticks or 1 second by default, but see [Speed Upgrades](Upgrades#speed-upgrade)), it executes every installed module once, from the leftmost module to the rightmost.
 
