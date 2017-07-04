@@ -1,4 +1,13 @@
-## Module Enhancements
+## Contents
+
+* [Fast Pickup Enhancement](Module-Enhancements#fast-pickup-enhancement)
+* [Pickup Delay Enhancement](Module-Enhancements#pickup-delay-enhancement)
+* [Redstone Enhancement](Module-Enhancements#redstone-enhancement)
+* [Regulator Enhancement](Module-Enhancements#regulator-enhancement)
+
+## Contents
+
+_Module Enhancements are a feature in v1.x and v2.x of the mod.  v3.x drops this feature in favour of Module Augments_
 
 Module Enhancements are a way of adding extra functionality to an individual module by crafting the module with one or more extra items.  It's strongly recommended to have a recipe display mod such as JEI installed to see what can be crafted; JEI will add useful tooltip descriptions to the output of enhancement recipes.  With JEI installed, you can press 'U' while the mouse is over a module to see what can be crafted with it.
 
