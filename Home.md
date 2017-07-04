@@ -10,10 +10,6 @@ This mod is for Minecraft 1.10.2, 1.11.2 & 1.12.  The 1.10.2 release _might_ wor
 
 - [ModularRouters Wiki](#modularrouters-wiki)
   * [The Item Router](The-Item-Router)
-    + [The Buffer](The-Item-Router#the-buffer)
-    + [Redstone Mode](The-Item-Router#redstone-mode)
-    + [Eco Mode](The-Item-Router#eco-mode)
-    + [Energy and Fluids](The-Item-Router#energy-and-fluids)
   * [Modules](Modules)
     + [Breaker Module](Modules#breaker-module)
     + [Detector Module](Modules#detector-module)
