@@ -1,5 +1,17 @@
+## Contents
 
-## Upgrades
+* [Overview](#overview)
+* [Blast Upgrade](Upgrades#blast-upgrade)
+* [Camouflage Upgrade](Upgrades#camouflage-upgrade)
+* [Fluid Transfer Upgrade](Upgrades#fluid-transfer-upgrade)
+* [Muffler Upgrade](Upgrades#muffler-upgrade)
+* [Range Upgrade](Upgrades#range-upgrade)
+* [Security Upgrade](Upgrades#security-upgrade)
+* [Speed Upgrade](Upgrades#speed-upgrade)
+* [Stack Upgrade](Upgrades#stack-upgrade)
+* [Sync Upgrade](Upgrades#sync-upgrade)
+
+## Overview
 
 While modules define _what_ a router does, upgrades affect _how_ the router does it.  There are 9 different upgrade types:
 
