@@ -64,3 +64,11 @@ This module can be added to any module which handles _items_ (as opposed to _blo
 Adding Stack Augments to a module increases the number of items it can process per tick; each Stack Augment doubles the number of items, up to a maximum of the item's natural stack size (64 for most items).
 
 If the router also has [Stack Upgrades](Upgrades#stack-upgrade) installed, the module's Stack Augments will override that; e.g. if a router has 6 Stack Upgrades, and a module has 2 Stack Augments, the module will process 4 items per tick, not 64.
+
+### XP Vacuum Augment
+
+This augment can only added to a Vacuum Module.
+
+When this augment is added, the Vacuum Module will absorb experience orbs _instead of_ items.  The orbs will be converted into Bottles o' Enchanting at the rate of 7XP per bottle (which is the average amount of XP gained by breaking a Bottle o' Enchanting).
+
+If XP Juice is available (as added by EnderIO), and the router holds a fluid-containing item, orbs will instead be converted to XP Juice at the rate of 20mB per 1XP and stored in the fluid container.
