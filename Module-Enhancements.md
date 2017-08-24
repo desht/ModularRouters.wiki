@@ -5,7 +5,7 @@
 * [Redstone Enhancement](Module-Enhancements#redstone-enhancement)
 * [Regulator Enhancement](Module-Enhancements#regulator-enhancement)
 
-## Contents
+## Overview
 
 _Module Enhancements are a feature in v1.x and v2.x of the mod.  v3.x drops this feature in favour of Module Augments_
 
