@@ -10,3 +10,5 @@
 * [XP Vacuum Augment](Module-Augments#xp-vacuum-augment)
 
 ## Overview
+
+Augments are craftable items which can be inserted into (and removed from) [modules](Modules).  Augments were introduced in v3.0.0 of the mod, and replace the older [module enhancement system](Module-Enhancements).
