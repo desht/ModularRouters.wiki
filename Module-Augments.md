@@ -56,3 +56,11 @@ When a module has the Regulator Augment activated, you will see an extra numeric
 * For the Fluid Module, the limit is a percentage of the target tank's capacity rather than a number of items. When pulling fluid from the target, the module will only run if there is more fluid than the configured percentage, and when pushing fluid to the target, the module will only run if there is less fluid than the configured percentage.
 
 It is not useful to add more than one Regulator Augment.
+
+### Stack Augment
+
+This module can be added to any module which handles _items_ (as opposed to _blocks_ or _fluids_).
+
+Adding Stack Augments to a module increases the number of items it can process per tick; each Stack Augment doubles the number of items, up to a maximum of the item's natural stack size (64 for most items).
+
+If the router also has [Stack Upgrades](Upgrades#stack-upgrade) installed, the module's Stack Augments will override that; e.g. if a router has 6 Stack Upgrades, and a module has 2 Stack Augments, the module will process 4 items per tick, not 64.
