@@ -15,7 +15,7 @@ Augments are craftable items which can be inserted into (and removed from) [modu
 
 ### Fast Pickup Augment
 
-This augment can only be added to the [Vacuum Module](Modules#vacuum-module).  It allows the Vacuum Module to ignore the normal pickup delay on dropped items - 40 ticks for items dropped by players, and 10 ticks for items dropped by other mean (e.g. sheep shearing) - and pick up items as soon as it sees them.  
+This augment can only be added to the [Vacuum Module](Modules#vacuum-module).  It allows the Vacuum Module to ignore the normal pickup delay on dropped items - 40 ticks for items dropped by players, and 10 ticks for items dropped by other means (e.g. sheep shearing) - and pick up items as soon as it sees them.  
 
 It is not useful to add more than one Fast Pickup augment.
 
@@ -29,13 +29,13 @@ It can be stacked; each augment added will increase the pickup delay on dropped/
 
 This augment can be added to any module which has a range (Sender Mk1/Mk2, Puller Mk1/Mk2, Extruder Mk1/Mk2, Vacuum).
 
-It can be stacked; each augment will reduce the range of the module by one block.  This is probably only useful in conjunction with the Vacuum Module, to control the range it scans for item.
+It can be stacked; each augment will reduce the range of the module by one block.  This is probably only useful in conjunction with the Vacuum Module, to control the range it scans for items.
 
 ### Range Up Augment
 
 This augment can be added to any module which has a range (Sender Mk1/Mk2, Puller Mk1/Mk2, Extruder Mk1/Mk2, Vacuum).
 
-It can be stacked; each augment will reduce the range of the module by one block.
+It can be stacked; each augment will increase the range of the module by one block.
 
 ### Redstone Augment
 
