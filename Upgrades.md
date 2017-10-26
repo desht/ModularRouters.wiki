@@ -18,7 +18,7 @@ While modules define _what_ a router does, upgrades affect _how_ the router does
 ### Blast Upgrade
 ![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/blastUpgrade.png) This upgrade makes the router fully immune to explosion damage, and also to being destroyed by boss mobs.
 
-* Note to modpack makers: the recipe for this module is probably cheaper than most indestructible (wither-proof) block recipes, so you might wish to change this recipe with CraftTweaker or equivalent.
+* Note to modpack makers: the default recipe for this module is probably cheaper than most indestructible (wither-proof) block recipes, so you might wish to change this recipe with CraftTweaker or equivalent.
 
 ### Camouflage Upgrade
 
