@@ -58,7 +58,9 @@ By default, a module operates on a single item at a time, but this can be increa
 
 ### Dropper Module
 
-![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike a vanilla Dropper.
+![](https://github.com/desht/ModularRouters/blob/master/src/main/resources/assets/modularrouters/textures/items/dropperModule.png) This module tries to drop an item from the router's buffer as an item entity in the world.  The drop will be adjacent to the router in the module's configured direction.  The item entity will be placed with a zero velocity, unlike the vanilla Dropper which adds an irritating random velocity to the item.
+
+* This is one of the few ways I'm aware of in modded Minecraft to drop a stack of items at a time (think bulk in-world crafting for AE2 crystal seeds...)  Most dropper devices drop only a single item at a time, but the Item Router can drop up to a stack of items at a time if you use [Stack Upgrades](Upgrades#stack-upgrade).
 
 ### Extruder Module Mk1
 
